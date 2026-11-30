@@ -1,0 +1,131 @@
+# Builds the BRS: CARGO downloads from the private source repo and publishes
+# them as a GitHub Release here (the download page and the in-game updater
+# read the latest release).
+#
+# To make a release: edit release-request.txt (commit=<BRS-CARGO-SOURCE commit>)
+# and release-notes.md on main, or run this workflow by hand from the Actions tab.
+# The version comes from the source's Cargo.toml; bump it there first.
+#
+# Needs the repository secret SOURCE_TOKEN: a fine-grained token with read-only
+# "Contents" access to ZOMGERZ/BRS-CARGO-SOURCE.
+name: Build and publish release
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_ref:
+        description: "BRS-CARGO-SOURCE commit or branch to build"
+        default: main
+        required: true
+  push:
+    branches: [main]
+    paths: [release-request.txt]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - name: Check out this repo (release notes, request)
+        uses: actions/checkout@v4
+        with:
+          path: installer
+
+      - name: Pick the source commit
+        id: ref
+        run: |
+          REF="${{ github.event.inputs.source_ref }}"
+          if [ -z "$REF" ]; then
+            REF=$(sed -n 's/^commit=//p' installer/release-request.txt | head -1 | tr -d '[:space:]')
+          fi
+          echo "ref=${REF:-main}" >> "$GITHUB_OUTPUT"
+          echo "Building BRS-CARGO-SOURCE at ${REF:-main}"
+
+      - name: Check out the game source
+        uses: actions/checkout@v4
+        with:
+          repository: ZOMGERZ/BRS-CARGO-SOURCE
+          ref: ${{ steps.ref.outputs.ref }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          path: src
+
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+
+      - name: Install build tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq nsis mingw-w64 zip pkg-config \
+            libasound2-dev libudev-dev libxkbcommon-dev libx11-dev libwayland-dev
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+          rustup target add x86_64-pc-windows-gnu
+          pip install --quiet ziglang cargo-zigbuild
+          mkdir -p "$HOME/tools"
+          curl -sSfL -o "$HOME/tools/appimagetool" https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage
+          curl -sSfL -o "$HOME/tools/runtime-x86_64" https://github.com/AppImage/type2-runtime/releases/download/continuous/runtime-x86_64
+          chmod +x "$HOME/tools/appimagetool"
+
+      - name: Cache cargo downloads
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+            ~/.cargo/git/db
+          key: cargo-${{ hashFiles('src/Cargo.lock') }}
+          restore-keys: cargo-
+
+      - name: Read the version
+        id: ver
+        working-directory: src
+        run: |
+          V=$(sed -n 's/^version *= *"\(.*\)"/\1/p' Cargo.toml | head -1)
+          echo "version=$V" >> "$GITHUB_OUTPUT"
+          if gh release view "v$V" --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            echo "::error::Release v$V already exists. Bump the version in Cargo.toml first."
+            exit 1
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Build for Windows
+        working-directory: src
+        run: |
+          (cd packaging/icon && x86_64-w64-mingw32-windres brs.rc -O coff -o "$RUNNER_TEMP/brs_res.o")
+          export CARGO_TARGET_X86_64_PC_WINDOWS_GNU_LINKER=x86_64-w64-mingw32-gcc
+          export CARGO_TARGET_X86_64_PC_WINDOWS_GNU_RUSTFLAGS="-C link-arg=$RUNNER_TEMP/brs_res.o"
+          cargo build --release --locked --target x86_64-pc-windows-gnu
+
+      - name: Build for Linux (glibc 2.31+)
+        working-directory: src
+        run: |
+          export CARGO_TARGET_X86_64_UNKNOWN_LINUX_GNU_RUSTFLAGS="-C link-arg=-Wl,--allow-shlib-undefined"
+          cargo zigbuild --release --locked --target x86_64-unknown-linux-gnu.2.31
+
+      - name: Package
+        working-directory: src
+        run: |
+          chmod +x packaging/linux/AppRun packaging/linux/*.sh packaging/package.sh
+          TOOLS="$HOME/tools" bash packaging/package.sh . "$GITHUB_WORKSPACE/dist"
+          cat "$GITHUB_WORKSPACE/dist/version.txt"
+
+      - name: Publish the release
+        run: |
+          V="${{ steps.ver.outputs.version }}"
+          NOTES="$GITHUB_WORKSPACE/installer/release-notes.md"
+          [ -f "$NOTES" ] || { echo "BRS: CARGO $V" > "$RUNNER_TEMP/notes.md"; NOTES="$RUNNER_TEMP/notes.md"; }
+          cd dist
+          gh release create "v$V" --repo "${{ github.repository }}" --title "BRS: CARGO $V" --notes-file "$NOTES" \
+            BRS-CARGO-Setup.exe BRS-CARGO-Windows.zip BRS-CARGO-Linux.AppImage BRS-CARGO-Linux.tar.gz SHA256SUMS.txt version.txt
+        env:
+          GH_TOKEN: ${{ github.token }}
