@@ -4,7 +4,7 @@
 
 BRS: CARGO is a free online arcade shooter. Get the latest build from the
 [Releases page](https://github.com/ZOMGERZ/BRS-CARGO-INSTALLER/releases/latest)
-or the download page (this repo's GitHub Pages site).
+or the download page at https://brscargo.net.
 
 | File | For |
 |---|---|
