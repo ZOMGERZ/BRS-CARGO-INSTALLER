@@ -1,4 +1,4 @@
-**BRS: CARGO 0.2.3** (online version 17)
+**BRS: CARGO 0.2.4** (online version 17)
 
 Nobody's coming. Fight to live.
 
@@ -6,10 +6,11 @@ Nobody's coming. Fight to live.
 - **Windows:** `BRS-CARGO-Setup.exe` (easiest). Windows may say "Windows protected your PC" because the game isn't code-signed yet: click **More info**, then **Run anyway**. Or `BRS-CARGO-Windows.zip` to run without installing.
 - **Linux:** `BRS-CARGO-Linux.AppImage` (one file: allow it to run as a program, then double-click). Or `BRS-CARGO-Linux.tar.gz` and run `play.sh`.
 
-**New in 0.2.3**
+**New in 0.2.4**
+- Smoother online play: fixes the stutter when playing on the server
 - First-person arms for every armor set, with magazines and proper reloads on every gun
 
-**Also new since 0.2.0 (0.2.2)**
+**From 0.2.2**
 - Find Match takes you to the mode you picked and joins the busiest match
 - Vote on the next map at the end of each match
 - 20 seconds to pick your loadout before a match, and 15 seconds to deploy when you join mid-match
