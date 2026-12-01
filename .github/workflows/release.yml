@@ -5,6 +5,12 @@
 # To make a release: edit release-request.txt (commit=<BRS-CARGO-SOURCE commit>)
 # and release-notes.md on main, or run this workflow by hand from the Actions tab.
 # The version comes from the source's Cargo.toml; bump it there first.
+# Running it by hand with "publish" unticked builds everything without
+# publishing (a test run; it also warms the build caches).
+#
+# Speed: Windows and Linux compile at the same time on two machines, with
+# their build folders cached between runs, then a third machine packages and
+# publishes.
 #
 # Needs the repository secret SOURCE_TOKEN: a fine-grained token with read-only
 # "Contents" access to ZOMGERZ/BRS-CARGO-SOURCE.
@@ -17,6 +23,10 @@ on:
         description: "BRS-CARGO-SOURCE commit or branch to build"
         default: main
         required: true
+      publish:
+        description: "Publish the release (untick for a test build)"
+        type: boolean
+        default: true
   push:
     branches: [main]
     paths: [release-request.txt]
@@ -29,11 +39,14 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  prepare:
     runs-on: ubuntu-24.04
-    timeout-minutes: 150
+    outputs:
+      ref: ${{ steps.ref.outputs.ref }}
+      version: ${{ steps.ver.outputs.version }}
+      publish: ${{ steps.ref.outputs.publish }}
     steps:
-      - name: Check out this repo (release notes, request)
+      - name: Check out this repo (release request)
         uses: actions/checkout@v4
         with:
           path: installer
@@ -46,44 +59,19 @@ jobs:
             REF=$(sed -n 's/^commit=//p' installer/release-request.txt | head -1 | tr -d '[:space:]')
           fi
           echo "ref=${REF:-main}" >> "$GITHUB_OUTPUT"
-          echo "Building BRS-CARGO-SOURCE at ${REF:-main}"
+          PUBLISH="${{ github.event.inputs.publish }}"
+          echo "publish=${PUBLISH:-true}" >> "$GITHUB_OUTPUT"
+          echo "Building BRS-CARGO-SOURCE at ${REF:-main} (publish: ${PUBLISH:-true})"
 
-      - name: Check out the game source
+      - name: Check out the game source (Cargo.toml only)
         uses: actions/checkout@v4
         with:
           repository: ZOMGERZ/BRS-CARGO-SOURCE
           ref: ${{ steps.ref.outputs.ref }}
           token: ${{ secrets.SOURCE_TOKEN }}
           path: src
-
-      - name: Free disk space
-        run: |
-          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
-          df -h /
-
-      - name: Install build tools
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq nsis mingw-w64 zip pkg-config \
-            libasound2-dev libudev-dev libxkbcommon-dev libx11-dev libwayland-dev
-          rustup toolchain install stable --profile minimal
-          rustup default stable
-          rustup target add x86_64-pc-windows-gnu
-          pip install --quiet ziglang cargo-zigbuild
-          mkdir -p "$HOME/tools"
-          curl -sSfL -o "$HOME/tools/appimagetool" https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage
-          curl -sSfL -o "$HOME/tools/runtime-x86_64" https://github.com/AppImage/type2-runtime/releases/download/continuous/runtime-x86_64
-          chmod +x "$HOME/tools/appimagetool"
-
-      - name: Cache cargo downloads
-        uses: actions/cache@v4
-        with:
-          path: |
-            ~/.cargo/registry/index
-            ~/.cargo/registry/cache
-            ~/.cargo/git/db
-          key: cargo-${{ hashFiles('src/Cargo.lock') }}
-          restore-keys: cargo-
+          sparse-checkout: Cargo.toml
+          sparse-checkout-cone-mode: false
 
       - name: Read the version
         id: ver
@@ -91,12 +79,39 @@ jobs:
         run: |
           V=$(sed -n 's/^version *= *"\(.*\)"/\1/p' Cargo.toml | head -1)
           echo "version=$V" >> "$GITHUB_OUTPUT"
-          if gh release view "v$V" --repo "${{ github.repository }}" >/dev/null 2>&1; then
+          if [ "${{ steps.ref.outputs.publish }}" = "true" ] && gh release view "v$V" --repo "${{ github.repository }}" >/dev/null 2>&1; then
             echo "::error::Release v$V already exists. Bump the version in Cargo.toml first."
             exit 1
           fi
         env:
           GH_TOKEN: ${{ github.token }}
+
+  windows:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - name: Check out the game source
+        uses: actions/checkout@v4
+        with:
+          repository: ZOMGERZ/BRS-CARGO-SOURCE
+          ref: ${{ needs.prepare.outputs.ref }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          path: src
+
+      - name: Install build tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq mingw-w64
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+          rustup target add x86_64-pc-windows-gnu
+
+      - name: Cache the build
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src -> target
+          key: windows
 
       - name: Build for Windows
         working-directory: src
@@ -106,22 +121,101 @@ jobs:
           export CARGO_TARGET_X86_64_PC_WINDOWS_GNU_RUSTFLAGS="-C link-arg=$RUNNER_TEMP/brs_res.o"
           cargo build --release --locked --target x86_64-pc-windows-gnu
 
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bin-windows
+          path: src/target/x86_64-pc-windows-gnu/release/brs.exe
+          retention-days: 3
+
+  linux:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - name: Check out the game source
+        uses: actions/checkout@v4
+        with:
+          repository: ZOMGERZ/BRS-CARGO-SOURCE
+          ref: ${{ needs.prepare.outputs.ref }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          path: src
+
+      - name: Install build tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq pkg-config libasound2-dev libudev-dev libxkbcommon-dev libx11-dev libwayland-dev
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+          pip install --quiet ziglang cargo-zigbuild
+
+      - name: Cache the build
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src -> target
+          key: linux
+
       - name: Build for Linux (glibc 2.31+)
         working-directory: src
         run: |
           export CARGO_TARGET_X86_64_UNKNOWN_LINUX_GNU_RUSTFLAGS="-C link-arg=-Wl,--allow-shlib-undefined"
           cargo zigbuild --release --locked --target x86_64-unknown-linux-gnu.2.31
 
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bin-linux
+          path: src/target/x86_64-unknown-linux-gnu/release/brs
+          retention-days: 3
+
+  package:
+    needs: [prepare, windows, linux]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Check out this repo (release notes)
+        uses: actions/checkout@v4
+        with:
+          path: installer
+
+      - name: Check out the game source
+        uses: actions/checkout@v4
+        with:
+          repository: ZOMGERZ/BRS-CARGO-SOURCE
+          ref: ${{ needs.prepare.outputs.ref }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          path: src
+
+      - name: Install packaging tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq nsis mingw-w64 zip
+          mkdir -p "$HOME/tools"
+          curl -sSfL -o "$HOME/tools/appimagetool" https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage
+          curl -sSfL -o "$HOME/tools/runtime-x86_64" https://github.com/AppImage/type2-runtime/releases/download/continuous/runtime-x86_64
+          chmod +x "$HOME/tools/appimagetool"
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: bin-windows
+          path: src/target/x86_64-pc-windows-gnu/release
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: bin-linux
+          path: src/target/x86_64-unknown-linux-gnu/release
+
       - name: Package
         working-directory: src
         run: |
+          chmod +x target/x86_64-unknown-linux-gnu/release/brs
           chmod +x packaging/linux/AppRun packaging/linux/*.sh packaging/package.sh
           TOOLS="$HOME/tools" bash packaging/package.sh . "$GITHUB_WORKSPACE/dist"
           cat "$GITHUB_WORKSPACE/dist/version.txt"
+          ls -la "$GITHUB_WORKSPACE/dist"
 
       - name: Publish the release
+        if: needs.prepare.outputs.publish == 'true'
         run: |
-          V="${{ steps.ver.outputs.version }}"
+          V="${{ needs.prepare.outputs.version }}"
           NOTES="$GITHUB_WORKSPACE/installer/release-notes.md"
           [ -f "$NOTES" ] || { echo "BRS: CARGO $V" > "$RUNNER_TEMP/notes.md"; NOTES="$RUNNER_TEMP/notes.md"; }
           cd dist
