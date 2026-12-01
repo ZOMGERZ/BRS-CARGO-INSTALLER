@@ -1,4 +1,4 @@
-**BRS: CARGO 0.2.6** (online version 18)
+**BRS: CARGO 0.2.8** (online version 19)
 
 Nobody's coming. Fight to live.
 
@@ -6,7 +6,12 @@ Nobody's coming. Fight to live.
 - **Windows:** `BRS-CARGO-Setup.exe` (easiest). Windows may say "Windows protected your PC" because the game isn't code-signed yet: click **More info**, then **Run anyway**. Or `BRS-CARGO-Windows.zip` to run without installing.
 - **Linux:** `BRS-CARGO-Linux.AppImage` (one file: allow it to run as a program, then double-click). Or `BRS-CARGO-Linux.tar.gz` and run `play.sh`.
 
-**New in 0.2.6**
+**New in 0.2.8**
+- Faster arcade movement, and a real crouch pose on the armor models
+- The menu no longer jumps into a match by itself, and CHARACTER never starts one
+- Matches load in properly
+
+**From 0.2.6**
 - Rebuilt Cyclone gatling and Nimbus plasma rifle: new full-size, high-detail models
 
 **From 0.2.5**
