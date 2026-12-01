@@ -1,4 +1,4 @@
-**BRS: CARGO 0.2.8** (online version 19)
+**BRS: CARGO 0.2.9** (online version 21)
 
 Nobody's coming. Fight to live.
 
@@ -6,7 +6,13 @@ Nobody's coming. Fight to live.
 - **Windows:** `BRS-CARGO-Setup.exe` (easiest). Windows may say "Windows protected your PC" because the game isn't code-signed yet: click **More info**, then **Run anyway**. Or `BRS-CARGO-Windows.zip` to run without installing.
 - **Linux:** `BRS-CARGO-Linux.AppImage` (one file: allow it to run as a program, then double-click). Or `BRS-CARGO-Linux.tar.gz` and run `play.sh`.
 
-**New in 0.2.8**
+**New in 0.2.9**
+- Highlands: a new Power Cores map
+- Breakable glass: it cracks, shatters into physical shards, and stays in sync online
+- Rebuilt core guns in high detail, sharper gun textures, and aiming down sights now lines the sight up properly (the Lineman stays visible through its reflex sight)
+- Updates install more reliably: a downloaded update installs by itself the next time you start the game, and the menu shows which version you're on (bottom right)
+
+**From 0.2.8**
 - Faster arcade movement, and a real crouch pose on the armor models
 - The menu no longer jumps into a match by itself, and CHARACTER never starts one
 - Matches load in properly
