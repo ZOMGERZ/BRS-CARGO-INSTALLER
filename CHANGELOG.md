@@ -18,7 +18,7 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
-## 0.2.11
+## 0.2.11 · 2026-12-02
 A brand-new look for the menus, and matches that flow like a big shooter.
 
 ### New
@@ -38,6 +38,8 @@ A brand-new look for the menus, and matches that flow like a big shooter.
 - Footsteps sound like boots on the ground instead of clanking, and the view no longer bobs with every step.
 - Stepping off a ledge is a real fall now, instead of snapping you down to the floor.
 - Soldiers' fingers wrap around their guns in third person and on the Character screen, and helmets sit properly on the neck.
+- Updating now shows a progress window, and the game starts again by itself when it's done.
+- New scoreboard and end screen, and a restyled pause menu, settings and health/ammo display.
 
 ### Fixed
 - Playing alone online, you no longer land back on an old end-of-match scoreboard.
