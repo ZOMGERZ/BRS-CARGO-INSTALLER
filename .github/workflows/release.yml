@@ -3,8 +3,11 @@
 # read the latest release).
 #
 # To make a release: edit release-request.txt (commit=<BRS-CARGO-SOURCE commit>)
-# and release-notes.md on main, or run this workflow by hand from the Actions tab.
+# on main, or run this workflow by hand from the Actions tab.
 # The version comes from the source's Cargo.toml; bump it there first.
+# The release notes come from the source's CHANGELOG.md entry for that version
+# (release-notes.md here is only a fallback), and after publishing the
+# workflow copies CHANGELOG.md here for brscargo.net's Patch notes section.
 # Running it by hand with "publish" unticked builds everything without
 # publishing (a test run; it also warms the build caches).
 #
@@ -217,10 +220,32 @@ jobs:
         if: needs.prepare.outputs.publish == 'true'
         run: |
           V="${{ needs.prepare.outputs.version }}"
-          NOTES="$GITHUB_WORKSPACE/installer/release-notes.md"
-          [ -f "$NOTES" ] || { echo "BRS: CARGO $V" > "$RUNNER_TEMP/notes.md"; NOTES="$RUNNER_TEMP/notes.md"; }
+          # Player notes for this version from the game's CHANGELOG.md (the same
+          # text as the in-game WHAT'S NEW window); release-notes.md is only the
+          # fallback when CHANGELOG.md has no entry for it.
+          NOTES="$RUNNER_TEMP/notes.md"
+          python3 installer/.github/scripts/release_notes.py src/CHANGELOG.md "$V" installer/release-notes.md "$NOTES"
           cd dist
           gh release create "v$V" --repo "${{ github.repository }}" --title "BRS: CARGO $V" --notes-file "$NOTES" \
             BRS-CARGO-Setup.exe BRS-CARGO-Windows.zip BRS-CARGO-Linux.AppImage BRS-CARGO-Linux.tar.gz SHA256SUMS.txt version.txt
         env:
           GH_TOKEN: ${{ github.token }}
+
+      # brscargo.net's Patch notes section reads CHANGELOG.md from this repo.
+      # (Only release-request.txt starts this workflow, so this push doesn't.)
+      - name: Update the patch notes page
+        if: needs.prepare.outputs.publish == 'true'
+        run: |
+          V="${{ needs.prepare.outputs.version }}"
+          [ -f src/CHANGELOG.md ] || { echo "no CHANGELOG.md in the source"; exit 0; }
+          cd installer
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git checkout -q -B main origin/main
+            cp ../src/CHANGELOG.md CHANGELOG.md
+            git add CHANGELOG.md
+            if git diff --cached --quiet; then echo "patch notes already up to date"; break; fi
+            git commit -q -m "Patch notes for v$V" && git push -q origin main && { echo "patch notes updated"; break; }
+            sleep $((i * 5))
+          done

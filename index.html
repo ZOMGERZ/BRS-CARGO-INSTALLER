@@ -151,13 +151,36 @@ code{font:13px var(--mono);background:var(--glass2);border:1px solid var(--line)
 .spec ul{margin:0;padding-left:18px;color:var(--dim);font-size:14.5px}
 .spec li{margin:4px 0}
 
+/* patch notes (filled from CHANGELOG.md, the same notes the game shows) */
+.notes{display:grid;grid-template-columns:220px 1fr;border:1px solid var(--line2);background:var(--glass)}
+.vlist{border-right:1px solid var(--line2);padding:14px;display:flex;flex-direction:column;gap:6px}
+.vlist .lbl{font:600 11px/1 var(--mono);letter-spacing:.16em;color:var(--faint);margin:2px 0 6px}
+.vbtn{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);background:none;color:var(--phos);font:800 15px/1 var(--disp);font-stretch:115%;letter-spacing:.03em;text-align:left;cursor:pointer;transition:border-color .15s,background .15s}
+.vbtn span{font:600 10.5px/1 var(--mono);letter-spacing:.12em;color:var(--dim)}
+.vbtn:hover{border-color:var(--line2)}
+.vbtn[aria-selected="true"]{border-color:var(--red);background:rgba(var(--red-g),.08);box-shadow:inset 3px 0 0 var(--red)}
+.vbody{padding:24px 28px;min-height:260px}
+.vbody .vh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.vbody .vh h3{font:900 34px/1 var(--disp);font-stretch:125%;text-transform:uppercase;margin:0}
+.vbody .vh .d{font:600 11px/1 var(--mono);letter-spacing:.14em;color:var(--dim);margin-left:auto}
+.vbody .hl{font-size:17px;color:var(--phos);margin:10px 0 0}
+.vbody h4{display:flex;gap:10px;align-items:center;font:600 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;margin:22px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line2)}
+.vbody h4 i{font-style:normal;color:var(--red)}
+.vbody ul{list-style:none;margin:0;padding:0}
+.vbody li{position:relative;padding-left:24px;margin:7px 0;color:#c3cde0;font-size:15px;line-height:1.5}
+.vbody li::before{content:"\2014";position:absolute;left:0;color:var(--red)}
+.vbody .wait{font:12px/1.6 var(--mono);color:var(--dim)}
+
 footer{border-top:1px solid var(--line2);padding:28px 0 40px;font:600 11px/1.8 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
 footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 @media (max-width:860px){
   .hero{grid-template-columns:1fr;padding-top:36px}
   .core{max-width:240px;order:-1}
-  .items,.sides,.specs{grid-template-columns:1fr}
+  .items,.sides,.specs,.notes{grid-template-columns:1fr}
+  .vlist{border-right:0;border-bottom:1px solid var(--line2);flex-direction:row;flex-wrap:wrap}
+  .vlist .lbl{width:100%}
+  .vbody{padding:20px 18px}
   .item:nth-child(odd){border-right:0}
   .steps,.modes{grid-template-columns:1fr}
   .bar .hide-s{display:none}
@@ -257,7 +280,17 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <div class="steps">
       <div class="step"><div class="n">01</div><h3>Install</h3><p>Run the file you downloaded. Windows may say "Windows protected your PC" because the game isn't code-signed yet: click <b>More info</b>, then <b>Run anyway</b>.</p></div>
       <div class="step"><div class="n">02</div><h3>Drop in</h3><p>Open the game and make a free account (just a username, email and password). Then press Find Match: it puts you on the official server, or in a bot match if it can't be reached. Bot matches work with no account.</p></div>
-      <div class="step"><div class="n">03</div><h3>Stay current</h3><p>When the menu says <b>Update available</b>, come back here and grab the new build. Installing over the old one keeps your settings and level.</p></div>
+      <div class="step"><div class="n">03</div><h3>Stay current</h3><p>The game updates itself: new versions download in the background and install the next time you start it, keeping your settings and level. After each update, <b>What's New</b> shows you what changed.</p></div>
+    </div>
+  </section>
+
+  <section id="patch-notes">
+    <div class="tag">Field updates // what changed</div>
+    <h2>Patch notes</h2>
+    <p class="intro">New features and fixes in every update. The game shows the same notes in <b>What's New</b> the first time you start a new version.</p>
+    <div class="notes" id="notes">
+      <div class="vlist" id="vlist" role="tablist" aria-label="Versions"><div class="lbl">UPDATES</div></div>
+      <div class="vbody" id="vbody" role="tabpanel"><p class="wait">Loading patch notes&hellip; If they don't appear, see the <a href="https://github.com/ZOMGERZ/BRS-CARGO-INSTALLER/releases">release notes</a>.</p></div>
     </div>
   </section>
 
@@ -314,7 +347,7 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </div>
   <div class="row" style="margin-top:6px">
     <span>Transmission ends. The Ledger takes no sides and keeps no records of this drop.</span>
-    <span><a href="https://github.com/ZOMGERZ/BRS-CARGO-INSTALLER/releases">Release notes</a></span>
+    <span><a href="#patch-notes">Patch notes</a> · <a href="https://github.com/ZOMGERZ/BRS-CARGO-INSTALLER/releases">Releases</a></span>
   </div>
 </footer>
 
@@ -336,10 +369,65 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   }
   // Fill in the build number, date and file sizes from the latest release.
   function mb(n){ return (n/1048576).toFixed(0) + " MB"; }
+
+  // Patch notes: CHANGELOG.md (copied here by the release workflow) holds the
+  // same player notes the game shows. Only versions that are out are listed.
+  var latestTag = null, notes = null;
+  function vnum(v){ var p = String(v).replace(/^v/i,"").split("."); return [0,1,2].map(function(i){ return parseInt(p[i]||"0",10)||0; }); }
+  function vcmp(a,b){ a=vnum(a); b=vnum(b); for (var i=0;i<3;i++){ if (a[i]!==b[i]) return a[i]-b[i]; } return 0; }
+  function esc(t){ return String(t).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function prettyDate(d){
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d||""); if (!m) return d||"";
+    return parseInt(m[3],10) + " " + ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"][parseInt(m[2],10)-1] + " " + m[1];
+  }
+  function parseChangelog(text){
+    var out = [], cur = null, sec = null;
+    text = text.replace(/<!--[\s\S]*?-->/g,"");
+    text.split(/\r?\n/).forEach(function(raw){
+      var line = raw.trim(), m;
+      if ((m = /^##\s+v?([0-9][0-9.]*)\s*(?:[\u00b7|]\s*(.+))?$/.exec(line))) { cur = {v:m[1], date:(m[2]||"").trim(), hl:"", secs:[]}; sec = null; out.push(cur); return; }
+      if (!cur) return;
+      if ((m = /^###\s+(.+)$/.exec(line))) { sec = {title:m[1], items:[]}; cur.secs.push(sec); return; }
+      if ((m = /^[-*]\s+(.+)$/.exec(line))) { if (!sec) { sec = {title:"Changes", items:[]}; cur.secs.push(sec); } sec.items.push(m[1]); return; }
+      if (line && line[0] !== "#") { if (!cur.secs.length) cur.hl += (cur.hl ? " " : "") + line; else if (sec && sec.items.length) sec.items[sec.items.length-1] += " " + line; }
+    });
+    return out;
+  }
+  function glyph(t){ t=t.toLowerCase(); return /^(new|added)/.test(t) ? "+" : /^(improv|changed|better)/.test(t) ? "\u25b2" : /^(fix|hotfix)/.test(t) ? "\u2713" : "\u2022"; }
+  function showNotes(){
+    if (!notes) return;
+    var list = notes.filter(function(e){ return latestTag ? vcmp(e.v, latestTag) <= 0 : !!e.date; }).slice(0, 12);
+    var vlist = document.getElementById("vlist"), vbody = document.getElementById("vbody");
+    if (!list.length) return;
+    vlist.innerHTML = '<div class="lbl">UPDATES</div>';
+    function pick(i){
+      var e = list[i];
+      vlist.querySelectorAll(".vbtn").forEach(function(b,j){ b.setAttribute("aria-selected", j===i ? "true" : "false"); });
+      var h = '<div class="vh"><h3>Build ' + esc(e.v) + '</h3><span class="d">' + esc(prettyDate(e.date) || "") + '</span></div>';
+      if (e.hl) h += '<p class="hl">' + esc(e.hl) + '</p>';
+      e.secs.forEach(function(s){
+        h += '<h4><i>' + glyph(s.title) + '</i>' + esc(s.title) + '</h4><ul>' + s.items.map(function(it){ return "<li>" + esc(it) + "</li>"; }).join("") + "</ul>";
+      });
+      vbody.innerHTML = h;
+    }
+    list.forEach(function(e,i){
+      var b = document.createElement("button");
+      b.className = "vbtn"; b.setAttribute("role","tab");
+      b.innerHTML = esc(e.v) + "<span>" + esc(i === 0 ? "LATEST" : prettyDate(e.date).replace(/ \d{4}$/,"")) + "</span>";
+      b.addEventListener("click", function(){ pick(i); });
+      vlist.appendChild(b);
+    });
+    pick(0);
+  }
+  fetch("CHANGELOG.md", {cache:"no-cache"})
+    .then(function(r){ return r.ok ? r.text() : null; })
+    .then(function(t){ if (t) { notes = parseChangelog(t); showNotes(); } })
+    .catch(function(){});
   fetch("https://api.github.com/repos/ZOMGERZ/BRS-CARGO-INSTALLER/releases/latest")
     .then(function(r){ return r.ok ? r.json() : null; })
     .then(function(rel){
       if (!rel) return;
+      latestTag = rel.tag_name || null; showNotes();
       document.getElementById("rel-name").textContent = rel.name || rel.tag_name;
       if (rel.published_at) {
         var d = new Date(rel.published_at);
