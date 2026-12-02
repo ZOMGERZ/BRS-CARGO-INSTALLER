@@ -35,6 +35,9 @@ A brand-new look for the menus, and matches that flow like a big shooter.
 - Leaving a match early still pays the XP for your score (the finish and win bonuses need you there at the end).
 - Find Match keeps you in the menu with a small queue box while it searches.
 - Armory and Character now show your soldier in the studio, and you can turn and zoom it.
+- Footsteps sound like boots on the ground instead of clanking, and the view no longer bobs with every step.
+- Stepping off a ledge is a real fall now, instead of snapping you down to the floor.
+- Soldiers' fingers wrap around their guns in third person and on the Character screen, and helmets sit properly on the neck.
 
 ### Fixed
 - Playing alone online, you no longer land back on an old end-of-match scoreboard.
