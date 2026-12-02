@@ -1,4 +1,4 @@
-**BRS: CARGO 0.2.9** (online version 21)
+**BRS: CARGO 0.2.10** (online version 23)
 
 Nobody's coming. Fight to live.
 
@@ -6,7 +6,16 @@ Nobody's coming. Fight to live.
 - **Windows:** `BRS-CARGO-Setup.exe` (easiest). Windows may say "Windows protected your PC" because the game isn't code-signed yet: click **More info**, then **Run anyway**. Or `BRS-CARGO-Windows.zip` to run without installing.
 - **Linux:** `BRS-CARGO-Linux.AppImage` (one file: allow it to run as a program, then double-click). Or `BRS-CARGO-Linux.tar.gz` and run `play.sh`.
 
-**New in 0.2.9**
+**New in 0.2.10**
+- Online: no more rubber banding (the server now waits for late inputs instead of guessing)
+- First-person hands: the support thumb no longer covers the sights, plus smoother hand and gun motion
+- Other players and the CHARACTER preview now hold every gun with both hands along the aim
+- Gunplay pass: recoil patterns, bloom, tuned time-to-kill, better hit feedback, layered gun sounds, aim sway, and a Firing Range to try every gun
+- Grounded movement: head motion in step with your feet, footsteps, planted feet on slopes and stairs, weightier starts
+- Cyclone rounds now leave the barrel and land on the crosshair
+- Breakable glass uses real recorded impact and shatter sounds
+
+**From 0.2.9**
 - Highlands: a new Power Cores map
 - Breakable glass: it cracks, shatters into physical shards, and stays in sync online
 - Rebuilt core guns in high detail, sharper gun textures, and aiming down sights now lines the sight up properly (the Lineman stays visible through its reflex sight)
