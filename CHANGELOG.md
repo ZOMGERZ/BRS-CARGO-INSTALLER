@@ -1,0 +1,140 @@
+# BRS: CARGO changelog
+
+<!--
+This file is what players see. The game shows it in the WHAT'S NEW window
+the first time it starts after an update (and from WHAT'S NEW on the main
+menu), the release workflow puts the same text on the GitHub release, and
+brscargo.net shows it under Patch notes.
+
+How to write an entry:
+- One "## <version> · <YYYY-MM-DD>" heading per release, newest first. The
+  version must match Cargo.toml (a test fails if the running version has no
+  entry). Leave the date off while the release is still being put together;
+  add it on release day.
+- An optional one-line headline right under the heading.
+- Then "### New", "### Improved" and/or "### Fixed", each a list of "- " lines.
+- Write for players, not developers: what changed for them, in plain words.
+  No PR numbers, file names, net versions or code names.
+- A version that never went public gets folded into the next one that did.
+-->
+
+## 0.2.11
+A brand-new look for the menus, and matches that flow like a big shooter.
+
+### New
+- New "Showroom" look for the menus: your soldier stands in a lit studio behind the main menu, wearing the armor you picked.
+- New main menu: a big PLAY button, your Armory and Character one click away, and your connection and level on the right.
+- New PLAY page with a card for every mode and a short description of each.
+- LAST MATCH page: look back at your last result, scoreboard and the XP you earned, then play the same mode again.
+- What's New: this window. It opens once after every update, and you can open it any time from the main menu.
+- Real models for the Lancer rocket launcher and the Shard grenade, with full hand animations for reloading and throwing.
+
+### Improved
+- Matches flow like a big shooter: if you join while others are on the end screen, you wait with them and go into the next match together.
+- Press READY on the end screen to skip the wait once everyone is ready.
+- Leaving a match early still pays the XP for your score (the finish and win bonuses need you there at the end).
+- Find Match keeps you in the menu with a small queue box while it searches.
+- Armory and Character now show your soldier in the studio, and you can turn and zoom it.
+- Footsteps sound like boots on the ground instead of clanking, and the view no longer bobs with every step.
+- Stepping off a ledge is a real fall now, instead of snapping you down to the floor.
+- Soldiers' fingers wrap around their guns in third person and on the Character screen, and helmets sit properly on the neck.
+
+### Fixed
+- Playing alone online, you no longer land back on an old end-of-match scoreboard.
+- The grenade now leaves your hand when the throw lets go, instead of flying out of your face.
+
+## 0.2.10 · 2026-12-02
+Online play is smooth, and every gun feels like it should.
+
+### New
+- Gunplay pass: every gun has its own learnable recoil pattern, the first aimed shot goes where you point, and long bursts spread out.
+- Hits feel like hits: armor sparks and clacks, a crunch when armor breaks, colored hitmarkers and optional damage numbers.
+- Every gunshot sounds fuller, and far-away shots echo and arrive a moment late, like real gunfire.
+- Firing Range (key 7 on the menu): try every gun on practice dummies and see your time to kill.
+- Footsteps you can hear, and head motion in step with your feet.
+
+### Improved
+- Movement feels grounded: feet plant on the floor without sliding, and heavier armor takes a moment longer to get going.
+- First-person hands: the support thumb no longer covers the sights, and the gun moves more naturally.
+- Other players and the Character preview now hold every gun with both hands along the aim.
+- Time to kill tuned for light, medium and heavy armor.
+- Breakable glass uses real recorded impact and shatter sounds.
+
+### Fixed
+- Online: no more rubber banding. The server no longer guesses your moves when your connection hiccups.
+- Cyclone rounds now leave the barrel and land on the crosshair.
+
+## 0.2.9 · 2026-12-01
+A new Power Cores map, and glass you can shoot through.
+
+### New
+- Highlands: a huge new Power Cores map in a river valley on Haven, with hilltop bases, bridges and fords.
+- Breakable glass: windows crack, shatter into real falling shards, and break for everyone online.
+
+### Improved
+- The six main guns were rebuilt in high detail, with sharper textures up close.
+- Aiming down sights now lines the sights up exactly with the crosshair.
+- Updates install more reliably: a finished download installs by itself the next time you start the game.
+- The main menu shows which version you're on (bottom right).
+
+### Fixed
+- The Lineman no longer disappears when you aim down its sight.
+
+## 0.2.8 · 2026-12-01
+Faster movement and a calmer menu.
+
+### Improved
+- Faster arcade movement, and a real crouch pose for every armor set.
+- A short loading card and loadout pick before every match, then a 3-2-1 countdown.
+
+### Fixed
+- The menu no longer jumps into a match by itself, and opening Character never starts one.
+- Matches load in properly.
+
+## 0.2.6 · 2026-11-30
+### Improved
+- The Cyclone gatling gun and the Nimbus plasma rifle were rebuilt as full-size, high-detail guns, with new effects and recoil.
+
+### Fixed
+- The Cyclone's barrels spin the right way.
+
+## 0.2.5 · 2026-11-30
+Make your soldier your own.
+
+### New
+- Character screen: pick helmets and outfits separately, save three outfits, and choose your Lone Wolf color and finish.
+- First-person arms and hands on every gun, with magazines and full reloads.
+
+### Fixed
+- Online play no longer stutters.
+
+## 0.2.2 · 2026-11-30
+### New
+- Vote for the next map at the end of every match.
+- 20 seconds to pick your loadout before a match, and 15 seconds to get ready when you join one already running.
+- EXIT GAME button on the main menu and the pause menu.
+
+### Improved
+- Find Match takes you to the mode you picked and joins the busiest match.
+- The Threshold Ring comes up every other match online.
+- Ray tracing: your own gun is lit properly.
+
+### Fixed
+- The Linux downloads keep permission to run.
+
+## 0.2.0 · 2026-11-30
+The first public test build.
+
+### New
+- Online play with Find Match: jump into a match on the official server, with bots filling empty slots.
+- Free player accounts: sign up, pick a username and reset your password by email.
+- Threshold Ring: a spinning space-station map you can run all the way around.
+- Power Cores weapons: the Cleaver disc launcher, the Cyclone gatling gun and the Nimbus plasma rifle.
+- Armor outfits, new sidearms and a loadout picker.
+- Ragdolls: fighters fall the way the killing shot or blast throws them.
+- New menus and HUD with a glowing screen look, and a side to fight for.
+- Windows installer and Linux downloads, and the game updates itself.
+
+### Improved
+- Real gun fire, layered explosions and smoother jetpack sound.
+- Weightier movement and smoother leg animation.
