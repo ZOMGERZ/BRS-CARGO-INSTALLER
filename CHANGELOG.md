@@ -18,6 +18,24 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.13 · 2026-12-03
+
+### New
+- Threshold Ring is rebuilt three times bigger: a 150 m station ring that turns gently enough not to make you queasy. You fight across a third of it, from the Republic breach at one pressure door to the Authority checkpoint at the other, with sector gates, a tram station, footbridges and the Sky Garden in the middle. The rest of the ring curves up overhead.
+- Space outside Threshold Ring: look up through the glass roof at a real star field, the gas giant Corvane Prime with its scrap ring, the green moon Haven, Vigil and Maren, and the glowing mouth of the Corvane Lane.
+- A space battle rages outside the station: Authority interceptors and Republic raiders dogfight, a frigate trades flak and missiles with Republic gunships, and ships break up in fireballs. Everyone in the match sees the same fight.
+- The west pressure door shows where the Republic blew its way in: a torn breach welded shut, scorch and shrapnel, Republic banners and spray paint, bullet scars round both garrisons, a failing light and beacons that never stopped turning.
+- Threshold Ring shops are dressed inside: a café, ticket office, newsstand, hotel lobby, noodle bar, electronics store, pharmacy and more.
+- New Graphics settings: Space battle (Off, Calm or Full) and Station spin view (Still, Slow or Real), so you can calm the view outside if the turning bothers you.
+
+## 0.2.12 · 2026-12-03
+
+### Improved
+- BRS: CARGO is the full game, not a demo: the word "demo" is gone from the game window and menus.
+
+### Fixed
+- Threshold Ring: players no longer spawn or show up outside the ring, which mostly happened when joining online in a party.
+
 ## 0.2.11 · 2026-12-02
 A brand-new look for the menus, and matches that flow like a big shooter.
 
