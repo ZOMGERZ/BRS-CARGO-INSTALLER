@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.14 · 2026-12-03
+
+### New
+- Joining a match on a new map now downloads it automatically.
+
 ## 0.2.13 · 2026-12-03
 
 ### New
