@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.15 · 2026-12-04
+
+### Improved
+- Threshold Ring: dust and scuffs gather on the floor round counters, scanners, kiosks, benches, planters and cargo cases, and the raid's scorch marks now show properly even under the bright concourse lights.
+
 ## 0.2.14 · 2026-12-03
 
 ### New
