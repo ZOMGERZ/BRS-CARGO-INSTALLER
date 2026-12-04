@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.17 · 2026-12-04
+
+### Fixed
+- Spent casings now come out of the ejection port while you aim down sights too, not from a spot in front of the gun.
+
 ## 0.2.16 · 2026-12-04
 
 ### Fixed
