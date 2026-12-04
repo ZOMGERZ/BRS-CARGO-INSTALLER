@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.16 · 2026-12-04
+
+### Fixed
+- Spent casings now fly out of each gun's ejection port on the right side of the receiver (or the top of the pistol slide), out to the right and a little up and back, instead of popping out of the middle of the barrel. They leave lying along the gun and tumble end over end like real brass. Fixed for your own gun and for other players' guns, on the rifles, the shotgun, the pistol and the machine pistol.
+
 ## 0.2.15 · 2026-12-04
 
 ### Improved
