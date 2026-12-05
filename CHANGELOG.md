@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.20 · 2026-12-05
+
+### Improved
+- Power Cores has a new name: M.R.C. Retrieval. The M.R.C. (Miniature Reactor Core) is the glowing green reactor core both sides fight over. The new name shows on the mode cards, Find Match, the loading screen, the scoreboard, the HUD, settings hints and friend invites. Same rules, same maps, same 10v10.
+
 ## 0.2.19 · 2026-12-05
 
 ### Fixed
