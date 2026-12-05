@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.19 · 2026-12-05
+
+### Fixed
+- Soldiers no longer walk and run with their legs spread wide. Their feet now step in under the hips, close to one line like real walking and running, and their knees bend straight forward instead of bowing out. They stand a little wider when still and wider again when crouched.
+
 ## 0.2.18 · 2026-12-05
 
 Players move like real soldiers now, in first person and in third person.
