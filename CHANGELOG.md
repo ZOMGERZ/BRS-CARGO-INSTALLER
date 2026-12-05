@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.23 · 2026-12-05
+
+### New
+- CREDITS on the main menu (or press K): a rolling credits screen naming everyone whose work went into the game, from the creator to the engine, tools, textures, sounds, fonts and every open-source library, with their licenses. Scroll it yourself with the mouse wheel or arrow keys, or press Space to pause.
+
 ## 0.2.22 · 2026-12-05
 
 ### New
