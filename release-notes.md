@@ -1,4 +1,4 @@
-**BRS: CARGO 0.2.22** (online version 28)
+**BRS: CARGO 0.2.23** (online version 28)
 
 Nobody's coming. Fight to live.
 
