@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.22 · 2026-12-05
+
+### New
+- Texture quality setting (Settings > Graphics): Ultra shows every armor, gun, map and prop texture at full size, High, Medium and Low make them smaller so the game runs on cards with less video memory. Restart the game after changing it.
+
 ## 0.2.21 · 2026-12-05
 
 ### Improved
