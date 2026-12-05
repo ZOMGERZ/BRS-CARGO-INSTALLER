@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.21 · 2026-12-05
+
+### Improved
+- Broken glass sounds real all the way down: falling pieces now clink and bounce with real recorded glass, and cracked panes snap and crackle with real recorded cracks, each with many takes so a shower of pieces never repeats.
+
 ## 0.2.20 · 2026-12-05
 
 ### Improved
