@@ -18,6 +18,21 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.18 · 2026-12-05
+
+Players move like real soldiers now, in first person and in third person.
+
+### Improved
+- Other players visibly reload, with the off hand pulling the old magazine, going to a pouch for a fresh one and seating it. Empty reloads finish by working the bolt or charging handle. The shotgun loads shell by shell and the launchers load from behind the shoulder.
+- Other players raise their gun to the eye when they aim down sights, carry it low and angled while sprinting, and their upper body kicks back with every shot.
+- Other players reach up and pull themselves over ledges when they climb, swing their legs over cover when they vault, wind up and throw grenades, and reach toward the anchor when they fire the grappling hook.
+- Hits now make other players flinch (harder for headshots), explosions rock them, and they dip on hard landings.
+- Standing players turn on the spot with small foot steps instead of sliding their feet round.
+- First person: reloads have more weight and follow-through, the camera moves a little with the reload, a mag slap or bolt pull, and vaults and climbs, and sprinting eases in and out smoothly. Heavier armor makes the gun bob and sway with more weight than light armor.
+
+### Fixed
+- The power cores in Power Cores now use their real model, the M.R.C. reactor core, instead of a plain glowing ball. It hovers and turns on its pad, the carrier wears it strapped to their back, and it stands on the ground where it was dropped. The hot cell in Rooftop Runner uses the same model.
+
 ## 0.2.17 · 2026-12-04
 
 ### Fixed
