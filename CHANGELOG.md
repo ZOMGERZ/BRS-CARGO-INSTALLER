@@ -18,6 +18,12 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.29 · 2026-12-06
+
+### Improved
+- Players standing still now shift their weight and breathe, like a real person holding a rifle, instead of standing frozen. The sway comes from motion capture of someone standing.
+- Turning on the spot takes short shuffling steps instead of full walking strides.
+
 ## 0.2.28 · 2026-12-06
 
 ### New
