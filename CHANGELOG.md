@@ -18,6 +18,43 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.41 · 2026-12-06
+
+Three new maps (Crownline for Freerunner, Glasswater for M.R.C. Retrieval, Hulkyard for Lone Wolf), every armor set in light, medium and heavy with real faces, and animated prestige gun skins.
+
+### New
+- Real faces inside the helmets: you can see the operator's face through the visor, modelled from the faces in our armor concept art, for men and women.
+- Pick your face on the LOADOUT page (OPERATOR tab). Any face goes with any armor set, or keep the set's own face.
+- Every armor set now comes in light, medium and heavy, each with its own look, and every set has a women's build.
+- Hulkyard, the new home of Lone Wolf. A shipbreaking slip out in the Scrapline, where a 110 m lane hauler lies half cut apart in the middle of the yard. Fight through the open bow, across the cut-away holds, around the glowing reactor core in the engine section, over the gantry crane and through the yard around it: the hab strip and its canteen, the viewport gallery looking out at the stars, the airlock row, the foreman's office, the sorting floor and the cutter bay. Five levels of decks, walks and grating, built for free-for-all, with loops instead of lanes and spawns that keep you away from other players.
+- The yard is alive: cutting torches throw sparks, relief vents breathe steam, dust hangs in the flood lights, and the stars turn slowly past the viewport as the station spins. Hot sodium lamps, haze and light shafts on higher effects settings.
+- Real scanned props all over the yard (welding carts, gas bottles, barrels, tool chests, shelving, office and canteen gear) and real recorded sound: the factory hum, the core, the vents, the torches and far-off hull plates clanging.
+- Hulkyard is the first map in the Lone Wolf map vote.
+- New M.R.C. Retrieval map: Glasswater. Two stations stand on rock headlands over a frozen lake on Vigil, 1.4 km core to core, with the Lung, a 270 m atmosphere tower, rising off its island in the middle. Ski the glacier, race straight across the black ice, or ride the old feed pipeline and come up inside the enemy's generator gallery through its tunnel. Each base takes the look of the side holding it. Glasswater is now M.R.C. Retrieval's main map, and Highlands stays in the map vote.
+- Different ground skis differently: black lake ice is the fastest thing on the map, the glacier is close behind, and snow and rock slow you down. The open water round the Lung's island drags you to a crawl, so cross on the causeways.
+- Crownline, the new home of Hot Cell and Rooftop TDM. Spawn on the Directorate Crown or the unfinished Scaffold tower and fight across three lanes: the Lumen Atrium (wall-run the two canyons either side of a giant ad Totem), the Lumen Gardens (slide down the glass pavilion roofs into the sunken Basin) and the Loop (a dead monorail with a train stalled on the bend). Above it all runs the Billboard Gantry; below, the Undercroft catches your falls.
+- Ziplines: drop off the Loop station's platform onto the cable and ride down onto the stalled train. Jump to let go (with your air jump back) or crouch to drop.
+- Thermal vents in the Undercroft blast you back up to the gardens.
+- In Hot Cell on Crownline the cell moves after every spike: the Basin, then the Totem gap, then the train roof. A spike blacks out the scored-on team's half for six seconds.
+- In Rooftop TDM on Crownline the lanes go dark one at a time and come back.
+- Prestige gun skins: every prestige rank now unlocks its own animated skin. Slipstream, Contour Scan and Forgefire for the bronze ranks, Red Tiger Prime, Legion Circuit and Stormguard for silver, and Molten Titan, Core Flow, Sunburst and Eternal for gold. Each one moves on the gun: racing streaks, a scan line, ember cracks, flowing Red Tiger stripes, data pulses, breathing lightning, liquid gold, radium core energy, rings of light, and a drifting starfield in deep black. Every skin fits every gun, they never reset, and everyone in the match sees them. Pick one with the CAMO button on the LOADOUT page, in the new PRESTIGE row. The PROGRESS track shows each skin on its prestige tile. On Effects: Low the skins keep their look but stop moving.
+- M.R.C. Retrieval bases now run on their generator. Each base has four loadout stations in its hall: walk up to one of your own and it refits you on the spot with full ammo and energy, and if you have picked a different loadout (press L anywhere in the match) it swaps you into it right there. A station never heals you.
+- Force fields seal Glasswater's back ways into each generator gallery, the ice hangar tunnel and the pipeline tunnel. Your own team walks straight through; the enemy can't get past while the generator runs. Knock the generator out and the fields drop. The hall stays open either way.
+- A freight lift runs up the shaft from each Glasswater generator gallery to the roof: jump in to ride up, hold crouch to ride down.
+- Each Glasswater base's sensor mast shows enemies within 300 m of it to its team: their names show through walls, and your screen counts how many are near your base. A red beacon blinks on top while it has power.
+- Knocking out a generator now turns off that base's stations, fields, lift and mast as well as its turrets, until it is repaired. Highlands gets the loadout stations too.
+
+### Improved
+- Visors are clear glass with no colour tint, so you can see the face behind them.
+- The Picker hood now sits over the head, and the Picker and Substation medium sets have new models.
+- Bots on Map Maker maps no longer snag on wall corners and stair mouths, sprint when they travel, and spread over a map's lanes in team matches (each picks a lane when it spawns and pushes it) instead of all piling into the middle.
+- Glasswater has weather now: the wind off the glacier gusts snow past you, spindrift races low across the black ice, freezing fog smokes off the open water round the Lung, and the Lung breathes a plume of vapour off its crown. None of it follows you indoors.
+- Glasswater has its own sound: wind that rises in the open and drops away inside the stations, the lake ice booming and singing under you, the Lung's turbines as you get close, the hum of the station rooms and steel creaking in the cold by the rig, barges and pipeline. All of it comes from free public-domain recordings, listed on the CREDITS screen.
+- Wall runs now work on angled and curved walls, not just straight ones.
+- Sliding down a slope speeds you up, and you stay on sloped roofs instead of hopping down them.
+- Bots find their way round Crownline's stairs, bridges and tiers.
+- Safer spawns in Team Deathmatch on every map. You now spawn where no enemy can see you, away from the fight and near your living teammates, instead of at a random point at your end of the map.
+
 ## 0.2.40 · 2026-12-06
 
 ### New
