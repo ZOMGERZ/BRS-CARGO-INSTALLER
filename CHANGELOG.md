@@ -18,6 +18,14 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.26 · 2026-12-06
+
+### New
+- Player names over heads, in team colors: blue Meridian, red Severed Republic, purple Reclaimers, and each player's own color in Lone Wolf. Teammates always show (dimmer behind walls). Enemies only show when you can actually see them, close up or with your crosshair on them, so a name never gives away someone behind cover.
+
+### Improved
+- Other players' jumps look real: legs tuck on the way up and reach for the ground on the way down, a running leap when moving fast with the pushing foot trailing, and feet together for a standing jump. No more legs splayed in the air.
+
 ## 0.2.25 · 2026-12-06
 
 ### New
