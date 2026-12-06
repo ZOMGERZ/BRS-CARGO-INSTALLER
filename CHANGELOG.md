@@ -18,6 +18,15 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.25 · 2026-12-06
+
+### New
+- Menu color (Settings > Interface): pick the highlight colour of the menus. Red, blue, amber, teal, violet or silver; red is the default.
+- M.R.C. Retrieval: pick your side on the loadout screen when you join. A side locks while it already has more players than yours, so the teams stay even.
+
+### Improved
+- No more "choose your side" screen on first start. In every other mode the game puts you on a team at random, keeping the teams even (party mates still play together).
+
 ## 0.2.24 · 2026-12-06
 
 ### Improved
