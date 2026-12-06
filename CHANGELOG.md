@@ -18,6 +18,40 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.34 · 2026-12-06
+
+### New
+- PROGRESS screen: click the Progress box on the main menu (or press U) to see every level from 1 to 99 and every prestige rank, with what each one unlocks. Things you have already earned are marked unlocked, the rest show as locked, and the list opens right at your level.
+- RANK SYSTEMS: a button on the Progress screen (or R) explains how levels, XP and prestige work, and shows all 10 prestige ranks as bronze, silver and gold emblems with new names, from Runner up to Master Legend.
+
+### Improved
+- Crash reports now also cover graphics errors, like the graphics card running out of memory, so those get fixed too.
+
+## 0.2.33 · 2026-12-06
+
+### New
+- All-new guns: the Warrant, Lineman, Breacher, Sentinel, Staccato, Charter, Lancer, Cleaver, Cyclone and Nimbus have new models built from our own concept art, at their real sizes. The Lineman is now a full-length battle rifle and the Warrant carries a compact optic.
+- Guns have working parts: slides and bolts cycle on every shot and lock back when you run dry, the Breacher's pump racks after each shot with your hand on it, the Charter's cylinder turns a chamber per shot and triggers move with your finger.
+
+### Improved
+- New hand grips, sights, reloads and shell ejection for every gun to match the new models: the Lancer loads through a side gate, the Cleaver's cassette and the Nimbus cell slide out the right side, and the Sentinel's magazine comes out of its grip.
+
+## 0.2.32 · 2026-12-06
+
+Fix for the game closing by itself.
+
+### Fixed
+- The game no longer closes by itself after a couple of minutes in a match. The names over players' heads were quietly using up more and more graphics memory until the game shut down.
+- If the graphics card ever reports a problem, the game now keeps running when it can, and writes down what happened (crash.txt and brs.log next to the game) instead of closing without a word.
+
+## 0.2.31 · 2026-12-06
+
+### New
+- Crash reports: if the game crashes or freezes, the next time you open it you're asked whether to send a short report so it can be fixed. You can read every line before it goes. It holds what went wrong, the game version, your graphics card and settings, and the last log lines, and never your files, passwords, chat or username. Choose Ask each time, Always send or Never send in Settings > Network > Crash reports.
+
+### Improved
+- The game now keeps a log of your last two sessions in the logs folder, which helps track down problems.
+
 ## 0.2.30 · 2026-12-06
 
 ### New
