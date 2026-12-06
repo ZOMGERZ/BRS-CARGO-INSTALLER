@@ -144,17 +144,27 @@ jobs:
           export LIBCLANG_PATH="C:/Program Files/LLVM/bin"
           RES="$(cygpath -w "$RUNNER_TEMP")\\brs_res.res"
           (cd packaging/icon && "C:/Program Files/LLVM/bin/llvm-rc.exe" -FO "$RES" brs.rc)
-          export CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_RUSTFLAGS="-C link-arg=$RES"
+          # Static C runtime (+crt-static) so players don't need the Visual C++
+          # Redistributable (vcruntime140.dll) installed. Plain RUSTFLAGS and no
+          # --target (this machine is already x86_64-pc-windows-msvc) so build
+          # scripts see crt-static too: dlss_wgpu's build.rs then links
+          # NVIDIA's static-CRT library (nvsdk_ngx_s) instead of nvsdk_ngx_d.
+          export RUSTFLAGS="-C target-feature=+crt-static -C link-arg=$RES"
           # Older source commits have no `dlss` feature: build those without it.
           FEATURES=""
           grep -q '^dlss = ' Cargo.toml && FEATURES="--features dlss"
-          cargo build --release --locked $FEATURES --target x86_64-pc-windows-msvc
+          cargo build --release --locked $FEATURES
+          # Fail here if the exe still needs the Visual C++ runtime DLLs.
+          "C:/Program Files/LLVM/bin/llvm-readobj.exe" --coff-imports target/release/brs.exe | grep -i 'Name:' | sort -u | tee "$RUNNER_TEMP/imports.txt"
+          if grep -qiE 'vcruntime|msvcp|concrt|api-ms-win-crt' "$RUNNER_TEMP/imports.txt"; then
+            echo "brs.exe still depends on the Visual C++ runtime" >&2; exit 1
+          fi
 
       - name: Gather the exe, the DLSS DLLs and NVIDIA's notice
         run: |
           OUT="$RUNNER_TEMP/bin"
           mkdir -p "$OUT"
-          cp src/target/x86_64-pc-windows-msvc/release/brs.exe "$OUT/"
+          cp src/target/release/brs.exe "$OUT/"
           if grep -q '^dlss = ' src/Cargo.toml; then
             cp dlss-sdk/lib/Windows_x86_64/rel/nvngx_dlss.dll dlss-sdk/lib/Windows_x86_64/rel/nvngx_dlssd.dll "$OUT/"
             pip install --quiet pypdf
