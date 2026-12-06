@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.37 · 2026-12-06
+
+### Fixed
+- Handguns in first person: your wrists no longer stick up above the gun. Both hands now hold the Sentinel, Staccato, Charter and Wasp with a straight, high grip.
+
 ## 0.2.36 · 2026-12-06
 
 ### Improved
