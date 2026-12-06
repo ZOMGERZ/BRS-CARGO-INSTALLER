@@ -18,6 +18,14 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.27 · 2026-12-06
+
+### New
+- M.R.C. Retrieval bases now defend themselves. Each base has a generator in its yard powering three auto-turrets (two on the roof, one guarding the yard) that lock on, lead you and fire plasma bolts you can dodge at speed. Turrets go for whoever is carrying their team's core first.
+- Knock out the enemy generator and their turrets go dark. Destroy turrets one by one with discs, plasma and gunfire.
+- Repair your own generator and turrets by standing next to them; more people repair faster. A destroyed one comes back online once it is fully repaired. Destroying and repairing both score points.
+- Bots raid the enemy generator when both cores are home, shoot turrets that shoot at them, and defenders run back to repair.
+
 ## 0.2.26 · 2026-12-06
 
 ### New
