@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.40 · 2026-12-06
+
+### New
+- Picking a gun on the LOADOUT page now shows it: point at any gun in the picker and its real 3D model appears at the top, turning slowly and wearing your camo, before you choose it.
+
 ## 0.2.39 · 2026-12-06
 
 ### New
