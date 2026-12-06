@@ -18,6 +18,26 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.39 · 2026-12-06
+
+### New
+- The PROGRESS screen is now a battle pass: one long track you scroll sideways, with a tile for every level from 1 to 99 that gives you something, and every prestige rank. Each tile shows a picture of what you get (the armor set itself, the camo, the emblem), and it marks what you have claimed, where you are now and what comes next.
+- Armor unlocks by weight class. Meridian and Severed Republic armor is open from level 1 in light, medium and heavy. Every other set opens one weight at a time between levels 5 and 98, and the LOADOUT page shows the level for each weight you still need.
+
+### Improved
+- RANK SYSTEMS fits on one screen: all ten ranks with their emblems and names, plus how levels and prestige work, with no scrolling.
+- Semi-auto guns and the Breacher shotgun fire much faster when you click quickly. The Lineman, Sentinel, Charter, Wasp and Linecaster now shoot about as fast as you can click, and the Breacher's pump is a lot shorter. A click just before the gun is ready is no longer lost: it fires the moment the gun can. Spamming still widens your spread, so aimed shots stay the best shots. Full-auto guns are unchanged.
+- Rooftop Runner has a new name: Freerunner. Its two modes are now Freerunner: Hot Cell and Freerunner: Team Deathmatch. The new name shows on the mode cards, Find Match, the loading screen, the scoreboard, the HUD and friend invites. Same rules, same Curfew rooftops, same 6v6.
+
+## 0.2.38 · 2026-12-06
+
+### Improved
+- Camos now unlock with your player level instead of each gun's level: a new camo every few levels from level 4 to 99 (Red Tiger at 33, Master Legend at 99), and every camo works on every gun. Once you prestige, every camo stays open. Gun levels are gone.
+
+### Fixed
+- With ray tracing on, the main menu no longer shows TV-style static (or a blown-out white floor) behind and on your operator. The menu now always uses normal lighting.
+- With ray tracing on, maps lit by lamps (like the inside of Threshold Ring) no longer go black: the ray tracer now sees every lamp, not just the sun.
+
 ## 0.2.37 · 2026-12-06
 
 ### Fixed
