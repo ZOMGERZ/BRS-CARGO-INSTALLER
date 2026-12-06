@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.24 · 2026-12-06
+
+### Improved
+- Other players now walk, jog and run with real motion capture: natural strides, heel-to-toe foot roll, hip sway and bounce, blended smoothly by speed, while their feet still plant on the ground without sliding. Aiming keeps a steady walking gait.
+
 ## 0.2.23 · 2026-12-05
 
 ### New
