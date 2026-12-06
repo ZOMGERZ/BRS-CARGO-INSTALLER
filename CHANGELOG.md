@@ -18,6 +18,15 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.30 · 2026-12-06
+
+### New
+- All-new armor: every one of the 15 armor makers now has its own set, built from our own concept art. Tamsin Arms, Pell & Harrow, Meridian Security, Ostra Forge, Greyline, Glowwork, Orrin Lines, Sallis Agricultural, Vey Dynamics, Kessler-Arrow, Saint-Ivo Atelier, Calder Energy, Ystrom Consolidated, The Notary and Aster Tooling. Each set comes with its own helmet, and any helmet fits any armor. Meridian and Ostra also come in a female build.
+- M.R.C. Retrieval fighters wear a clip-on jetpack that matches their weight class: slim twin thrusters for light, two nozzles for medium and four nozzles with armored fuel cells for heavy.
+
+### Improved
+- Armor is looks only: your weight class still sets your armor and speed, and every set can be worn in any weight class. New makers unlock as you level up.
+
 ## 0.2.29 · 2026-12-06
 
 ### Improved
