@@ -1,0 +1,83 @@
+# TEMPORARY test of the MSVC + NVIDIA DLSS Windows build (no publish, no
+# release queue). Delete this branch after the check.
+name: DLSS Windows test build
+on:
+  push:
+    branches: [claude/dlss-wintest]
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 120
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Check out the game source
+        uses: actions/checkout@v4
+        with:
+          repository: ZOMGERZ/BRS-CARGO-SOURCE
+          ref: claude/project-thread-ce8zov
+          token: ${{ secrets.SOURCE_TOKEN }}
+          path: src
+
+      # The SDK's DLLs and libraries live in Git LFS.
+      - name: Get the NVIDIA DLSS SDK (v310.5.3, the version dlss_wgpu 4 needs)
+        uses: actions/checkout@v4
+        with:
+          repository: NVIDIA/DLSS
+          ref: v310.5.3
+          path: dlss-sdk
+          lfs: true
+
+      # bindgen only needs the Vulkan headers (VULKAN_SDK/Include).
+      - name: Get the Vulkan headers
+        uses: actions/checkout@v4
+        with:
+          repository: KhronosGroup/Vulkan-Headers
+          path: vulkan-headers
+
+      - name: Install build tools
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+          rustup target add x86_64-pc-windows-msvc
+
+      - name: Cache the build
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src -> target
+          key: windows-msvc
+
+      - name: Build for Windows
+        working-directory: src
+        run: |
+          export DLSS_SDK="$GITHUB_WORKSPACE/dlss-sdk"
+          export VULKAN_SDK="$GITHUB_WORKSPACE/vulkan-headers"
+          export LIBCLANG_PATH="C:/Program Files/LLVM/bin"
+          RES="$(cygpath -w "$RUNNER_TEMP")\\brs_res.res"
+          (cd packaging/icon && "C:/Program Files/LLVM/bin/llvm-rc.exe" -FO "$RES" brs.rc)
+          export CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_RUSTFLAGS="-C link-arg=$RES"
+          # Older source commits have no `dlss` feature: build those without it.
+          FEATURES=""
+          grep -q '^dlss = ' Cargo.toml && FEATURES="--features dlss"
+          cargo build --release --locked $FEATURES --target x86_64-pc-windows-msvc
+
+      - name: Gather the exe, the DLSS DLLs and NVIDIA's notice
+        run: |
+          OUT="$RUNNER_TEMP/bin"
+          mkdir -p "$OUT"
+          cp src/target/x86_64-pc-windows-msvc/release/brs.exe "$OUT/"
+          if grep -q '^dlss = ' src/Cargo.toml; then
+            cp dlss-sdk/lib/Windows_x86_64/rel/nvngx_dlss.dll dlss-sdk/lib/Windows_x86_64/rel/nvngx_dlssd.dll "$OUT/"
+            pip install --quiet pypdf
+            python src/packaging/dlss/notice.py dlss-sdk "$OUT/NVIDIA_DLSS_NOTICE.txt"
+          fi
+          ls -la "$OUT"
+          echo "OUT=$OUT" >> "$GITHUB_ENV"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bin-windows
+          path: ${{ env.OUT }}
+          retention-days: 3
+
