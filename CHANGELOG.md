@@ -18,6 +18,19 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.43 · 2026-12-06
+
+### Fixed
+- With ray tracing on, the main menu no longer leaves ghost copies of its text or a halo around your operator.
+
+### Improved
+- Hulkyard sounds bigger and busier: the hauler's hull groans and creaks as it settles, steel plates crash somewhere across the yard, the gantry crane sounds its warning buzzer before it moves, the Lock 3 airlock cycles, grinders whine on the sorting floor and in the cutter bay, and the two cutting torches now sound like a real plasma cutter and arc welder, all over a deeper hall tone.
+- Glasswater looks like a real frozen lake now. The ground uses photo-scanned snow, granite and glacier ice, and steep faces show bare rock instead of stretched snow. Fresh snow glints in the sun as you move.
+- The lake ice is deep and clear: you see cracks and bubbles frozen at different depths, and the Hold lies dark under the ice with a few of its cabin lights still on.
+- A clear polar sky with the low sun in the south. The snow, ice and stations are lit by the sky itself, and the black ice reflects it.
+- The Lung is a real building now: board-formed concrete, breathing vents, steel deck rings with icicles, a scaffold wrapped in insulation foil near the top, a steel lattice crown up to 420 m and two tower cranes.
+- The mountains around the cirque have eroded ridges and gullies. The glacier has fractured blue seracs, and split granite boulders sit on the moraine.
+
 ## 0.2.42 · 2026-12-06
 
 ### Fixed
