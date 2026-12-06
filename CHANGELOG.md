@@ -18,6 +18,12 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.42 · 2026-12-06
+
+### Fixed
+- With ray tracing on, the main menu no longer smears: the menu text, panels and your operator stay sharp instead of leaving trails.
+- With ray tracing on, lamp-lit maps are a little less grainy.
+
 ## 0.2.41 · 2026-12-06
 
 Three new maps (Crownline for Freerunner, Glasswater for M.R.C. Retrieval, Hulkyard for Lone Wolf), every armor set in light, medium and heavy with real faces, and animated prestige gun skins.
