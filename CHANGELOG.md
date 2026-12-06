@@ -18,6 +18,18 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.28 · 2026-12-06
+
+### New
+- One LOADOUT page replaces the Armory and Character screens. Build your loadouts and pick your armor in one place, with your operator standing in the middle wearing it.
+- Build up to five loadouts of your own, each with its own name, weight class, primary and secondary. Five presets (Assault, Close Quarters, Marksman, Heavy Support, Runner) are there until you do; changing a preset makes your own copy.
+- M.R.C. Retrieval has loadouts of its own: pick your weight class and which gun (Cleaver, Cyclone or Nimbus) is in your hands when you spawn. You still carry all three.
+- Before a match, and when you join one already going, the map loads in blurred behind a simple list of your loadouts (or the presets if you haven't built any). Click one or press its number and deploy. The M.R.C. Retrieval side pick is still there.
+
+### Improved
+- Armor keeps the colors it was made with, so there are no color or finish picks anymore. In Lone Wolf everyone gets their own color automatically.
+- Your old guns and weight class carry over as your first loadout.
+
 ## 0.2.27 · 2026-12-06
 
 ### New
