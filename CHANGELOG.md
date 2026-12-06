@@ -18,6 +18,35 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.36 · 2026-12-06
+
+### Improved
+- The seven new guns are held properly in first and third person: each hand sits on the grip and handguard of its own gun, and you aim through each gun's own sights. The Torque and Wasp reload with their real magazines, and their bolt and slide cycle on every shot and lock back when empty. The Rockfall loads its cylinder two rounds at a time and spins it shut, the Sledge carries its bipod folded and the Core Cutter lifts its power cell to vent when it overheats.
+- Faces no longer look hollow through helmet visors.
+
+## 0.2.35 · 2026-12-06
+
+A new LOADOUT page, gun levels and camos, seven new guns and a new logo.
+
+### New
+- Torque submachine gun: a new primary for the core modes. Hits harder than the Staccato up close and falls off sooner than the Warrant.
+- Wasp smart pistol: a new sidearm whose rounds steer to an enemy near your crosshair within 30 m.
+- M.R.C. Retrieval loadouts now pick your guns: light armor carries 2, medium 3 and heavy 4, from eight M.R.C. guns. Keys 1 to 4 pick them, and the wheel cycles through.
+- Rockfall grenade launcher: six bouncing grenades in a revolving cylinder.
+- Linecaster beam rifle: one exact long-range shot that drains a third of your jetpack energy.
+- Sledge mortar (heavy armor only): a slow, high lob with a huge blast.
+- Mender repair beam: heals teammates and mends your own generators and turrets from up to 14 m away.
+- Core Cutter (heavy armor only): a continuous cutting beam that overheats.
+- A new BRS: CARGO logo and icon in red and black. You'll see the logo when the game starts and at the top of every menu, and the new icon on the game, the installer, your taskbar and the Start menu.
+- Gun levels and camos: every gun now levels up on its own, from 1 to 50, as you get kills with it (headshots, direct hits and multi-kills earn extra, and repairs level the Mender). Each level unlocks a new camo for that gun, 34 in all: 19 field patterns (Red Tiger among them), 12 metals from Gunmetal to Damascus, and the glowing Obsidian, Ion, Radiant and Master Legend at the top. Every camo comes for every gun. Press CAMO next to a gun on the LOADOUT page to pick one, or click a locked one to try it on. Everyone in the match sees your camo, and the end screen shows the guns you levelled.
+
+### Improved
+- A cleaner LOADOUT page with two tabs. LOADOUTS has your loadouts and the presets on the left, your operator in the middle and one editor on the right: pick a weight class, then click a gun slot to choose its gun. OPERATOR is just your armor: 15 sets as big cards and the build.
+- Presets can't be changed by accident any more: press Customize to copy one into your own loadouts. Your own loadouts can now be deleted too.
+- Picking a loadout in a match is now a row of cards over the blurred map, with your last pick ready to go.
+- Armor is worn as whole sets: every set comes with its own helmet, so there is no more helmet mixing.
+- The colored box on the back of every player is gone. Teams show by the colored names above heads.
+
 ## 0.2.34 · 2026-12-06
 
 ### New
