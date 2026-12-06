@@ -9,7 +9,9 @@
 <meta property="og:description" content="Corvane system, Year 9 of the Long Dark. 1,337 reactor cores left. Everyone wants one. Download for Windows or Linux.">
 <meta property="og:image" content="https://brscargo.net/img/icon.png">
 <meta name="theme-color" content="#040508">
-<link rel="icon" href="img/icon.png">
+<link rel="icon" href="img/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="256x256" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet">
@@ -58,6 +60,9 @@ a{color:var(--blue)}
 .ghost{position:absolute;right:-6vw;top:10px;font:900 clamp(140px,26vw,360px)/.8 var(--disp);font-stretch:125%;letter-spacing:-.03em;color:rgba(var(--red-g),.05);pointer-events:none;user-select:none;white-space:nowrap;z-index:-1}
 h1{font:900 clamp(60px,11vw,150px)/.84 var(--disp);font-stretch:125%;margin:16px 0 22px;letter-spacing:-.02em;text-transform:uppercase;color:var(--phos);
   text-shadow:-3px 0 rgba(var(--red-g),.7),3px 0 rgba(var(--blue-g),.7),0 0 32px rgba(255,255,255,.16)}
+.mark{display:block;height:22px;width:auto;filter:drop-shadow(0 0 6px rgba(var(--red-g),.45))}
+h1.logo{line-height:0;text-shadow:none;margin:22px 0 26px}
+h1.logo img{display:block;width:clamp(240px,42vw,560px);height:auto;filter:drop-shadow(0 0 18px rgba(var(--red-g),.35))}
 h1 span{color:var(--red);text-shadow:0 0 12px rgba(var(--red-g),.8),0 0 44px rgba(var(--red-g),.4)}
 .tagline{font:800 clamp(18px,2.2vw,24px)/1.25 var(--disp);font-stretch:115%;text-transform:uppercase;letter-spacing:.02em;margin:0 0 18px;color:var(--phos)}
 .lede{color:#c3cde0;max-width:600px;margin:0 0 30px;font-size:16.5px}
@@ -191,7 +196,7 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <body>
 <header class="wrap">
   <div class="bar">
-    <span class="live"><b>BRS<i>:</i>CARGO</b><span class="dot"></span><span>Corvane relay</span><span class="hide-s">· open band · Year 9 of the Long Dark</span></span>
+    <span class="live"><img class="mark" src="img/logo.svg" alt="BRS: CARGO" width="51" height="22"><span class="dot"></span><span>Corvane relay</span><span class="hide-s">· open band · Year 9 of the Long Dark</span></span>
     <span class="live"><span class="hide-s">play.brscargo.net</span><span class="code" aria-hidden="true"><i style="width:2px"></i><i style="width:1px;opacity:0"></i><i style="width:3px"></i><i style="width:1px;opacity:0"></i><i style="width:1px"></i><i style="width:2px;opacity:0"></i><i style="width:4px"></i><i style="width:1px;opacity:0"></i><i style="width:2px"></i><i style="width:1px;opacity:0"></i><i style="width:1px"></i><i style="width:3px;opacity:0"></i><i style="width:2px"></i></span></span>
   </div>
 </header>
@@ -201,7 +206,7 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <div class="ghost" aria-hidden="true">CARGO</div>
     <div>
       <div class="tag">Ledger courier drop // field kit available</div>
-      <h1>BRS:<br><span>CARGO</span></h1>
+      <h1 class="logo"><img src="img/logo.svg" alt="BRS: CARGO" width="560" height="241"></h1>
       <p class="tagline">Nobody's coming. Fight to live.</p>
       <p class="lede">Nine years ago the Aster Foundry melted and the lights went out across the Corvane system. The last <b class="k">1,337 reactor cores</b> are all the power left, and both sides will kill for every one. A free, fast online shooter: team deathmatch, free-for-all, rooftop runs and huge 10v10 core raids, with bots in every mode.</p>
       <div class="cta">
