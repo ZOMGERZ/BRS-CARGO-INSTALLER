@@ -18,6 +18,24 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.44 · 2026-12-06
+
+### New
+- NVIDIA DLSS setting (Settings > Graphics) for RTX cards: the game draws fewer pixels and DLSS rebuilds a sharp full-size picture, for more FPS. Pick Auto, DLAA (sharpest), Quality, Balanced, Performance or Ultra Performance. Other graphics cards keep the normal anti-aliasing.
+- Low latency setting (Settings > Graphics): On lets only one finished frame wait for the screen instead of two, so your shots and turns show up sooner. Ultra goes further (takes effect after a restart). Works on every graphics card and helps most with VSync on.
+- Gun sights now have real glowing reticles: a holographic ring and dot on the Warrant and Torque, and a red dot on the Lineman. They glow in any light, ray tracing included.
+- Unlockable reticles: 10 reticle shapes for red dot and holo sights (dot, circle dot, chevron, cross, T-post, arcs, triangle, double ring, diamond, or each sight's own) and 10 colors. Red, green and white plus the first three shapes are yours from the start; the rest open as you level up and show on the PROGRESS track.
+- Pick your reticle shape and color on the LOADOUT page. Locked ones show the level that opens them.
+
+### Improved
+- Ray tracing on NVIDIA RTX cards now uses NVIDIA DLSS Ray Reconstruction to clean up the picture: far less grain in dark, lamp-lit rooms, and on high resolutions it also renders faster. It turns on by itself with ray tracing; other cards keep the old smoothing.
+
+### Fixed
+- Helmets fit the heads under them: every helmet was far too big for its operator (male and female). They are now real helmet size, the face inside still shows through the visor, and operators keep their real height.
+- Aiming down an optic now lines its reticle up exactly with where your shots go, in the middle of the sight window. Before, your aim point sat on the window's bottom edge.
+- The Warrant's holo sight no longer has a solid piece blocking half its window, and the Lineman's and Torque's sight glass is clear.
+- The hip crosshair (and its dark outline) no longer shows on top of the sight picture while you aim through an optic.
+
 ## 0.2.43 · 2026-12-06
 
 ### Fixed
