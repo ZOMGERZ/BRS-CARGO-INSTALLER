@@ -18,6 +18,24 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.51 · 2026-12-07
+
+### Improved
+- Crownline got its first art pass: real stone, marble, terrazzo, wet paving, steel grating, lawns and teak in the gardens, painted train cars with windows and doors, and office towers with proper glass curtain walls, floor bands and lit and dark floors. The skyline round the map steps back into narrower crowns with roof caps.
+- Crownline's landmarks are real models now: a lattice tower crane with its cab, counterweights and hook, monorail cars with windows, doors and roof units, glass pavilions you can see into (a lit café bar, tables, trees and pendant lamps), and the Totem in a marble plinth with panelled screens and steel fins.
+
+### Fixed
+- The game starts again after an update. Since 0.2.50 the "Getting game data" window closed right away on Windows, so the game never opened.
+- When the online server gets a new version before the download is published, the menu no longer says "Update available" with nothing to download. It says the update is on its way, and the game now checks for it every couple of minutes, so it starts downloading by itself as soon as it's out.
+- Opening the game no longer drops you straight into a match. Pressing Enter once on the main menu (or to skip the start-up screen) used to open PLAY and start Find Match in the same key press. Now Enter on the main menu only opens PLAY, and the key or click that skips the start-up screen does nothing else.
+- Eyes are no longer squeezed small in the Foreman and Glasshouse helmets, and the head is no longer too big for the Foreman.
+- Heads look straight ahead and every helmet sits centred on the body (Warden sat a centimetre off to one side, Escort was turned, and some faces were turned a few degrees).
+- Chinstraps sit under the chin for men and women alike (women's helmets now have their own strap fit) instead of hanging past the jaw to the collar: Foreman, Hauler, Issue Vest, Operator, Substation, Vanguard Line, Warden and Writ.
+- Helmet and head sit forward over the neck instead of leaning back behind it in side view.
+- No more stray flap of the old figure's chin sticking out under the helmet (Warden, Hauler, Vanguard Line and others).
+- The back of the neck stays inside the collar instead of showing as a flap of skin behind the helmet, and the back of the head no longer folds in under the shell.
+- The Glasshouse face no longer clips through its mask, and its eyes are open behind the glass.
+
 ## 0.2.50 · 2026-12-07
 
 ### New
