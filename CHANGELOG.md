@@ -18,6 +18,48 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.50 · 2026-12-07
+
+### New
+- New Close Quarters map: Seed Vault. Fight through a Company seed vault cut into a mountain on Haven. Three lanes: the frozen Cold Store on the west side, the Seed Hall in the middle with its towering seed racks and a crater in the roof letting snow and daylight fall in, and the Hillside Cut outside on the east, a snowy ledge over the valley. The Curator's Office looks down over the whole hall from behind its broken windows, and you can get into it three ways. The Authority holds the main portal in the north, the Republic cut its way in through the south with a thermal lance. Every three minutes the vault's power cycles: the lights drop to emergency red for 15 seconds and the compressors die, until the breakers come back on.
+- New mode: M.R.C. Hunters (10v10). Cores lie scattered across a huge 3 km valley, sealed in wreck caches or dropped by Core Falls every few minutes. Find one, carry it, and load it into one of the six lifters to launch it off-world for 100 points. First team to 1,500 wins, or the higher score after 20 minutes.
+- Lifters belong to nobody: both teams use them. A loaded lifter charges for 20 seconds; enemies in the ring pause the charge, and enemies holding the ring alone for 4 seconds steal it, cores and all. Four lifters are open at a time and a pair swaps every 4 minutes. In the last 2 minutes (Last Lift) every lifter opens and cores count double.
+- Press X to fire your scanner pulse: it shows every hidden core within 250 m for a few seconds. Markers over the world show the lifters, the next Core Fall and your scanner pings.
+- Hunters movement mixes M.R.C. Retrieval and Freerunner: ski and jetpack across the open ground, wall run, Kicker boost, grapple and ride ziplines on structures. Jets and the Kicker share one energy bar; wall runs and ziplines fill it back up. Carrying a core costs you the grapple and the Kicker and cuts your jets to 60%.
+- New map: Long Fall, the valley on Haven where a piece of the Meridian Line came down. Landing zones in the north-west and south-east, the Kiln burning in the basin, wrecks strewn along the crash scar, the Spillway dam and the Steamfield, with ziplines and thermal vents to get around. This first version is laid out at full size with simple shapes; the full art comes later.
+- In Hunters you go down before you go out. A downed player crawls, can't shoot or jet, drops any core they carry, and bleeds out after 30 seconds. A teammate can hold F next to you for 4 seconds to revive you, or hold F and walk to drag you out of the line of fire first. Enemies can finish you off, and you can hold F yourself to give up and respawn. Markers show downed teammates and how long they have left.
+- Bots play Hunters too: they crack caches, carry cores to the lifters, guard and steal charging lifters, fight on foot up close, and run over to revive downed teammates.
+- Kill cam. When you die, the camera lifts out over your body and turns to whoever got you, then replays the last few seconds from their eyes, with the killing shot in slow motion. Their nameplate card shows what gun, camo and armor they used, how far away they were and how much health they had left, and a damage report shows who hurt you, how much, and what you did to your killer.
+- Press Space to skip it. You respawn as soon as the mode's normal timer is up, so watching never costs you time unless you want it to. Your loadout key opens the loadout picker over the replay, and right click switches between the killer's eyes and over their shoulder.
+- Freerunner modes watch from over the killer's shoulder, so fast wall runs and ziplines are easy to follow. Disc, rocket and grenade kills ride the shot in, and a base turret's kill is shown from the turret.
+- Final kill cam: when a match ends, everyone watches the kill that won it before the scoreboard. In M.R.C. Retrieval and Hot Cell it's the final capture instead.
+- New Gameplay settings: Kill cam (On, Death camera only, Off), Kill cam view, Final kill cam and Kill cam slow motion.
+- A real pre-match lobby: Find Match now takes you to a lobby screen where the match fills up before it loads. You see every seat, other players arriving with their nameplates, levels and titles, and bots dropping in one by one (marked BOT) until it's full. The clock runs 40 seconds from the first player, cut to 8 seconds once every real player presses READY.
+- Map vote in the lobby: pick one of two maps or Random (keys 1, 2, 3). Only real players vote, and a tie is settled at random. At 0:10 the vote locks and the teams are drawn: parties stay together and real players are split evenly. M.R.C. Retrieval side pick happens here too.
+- Pick your loadout in the lobby (L or the LOADOUT button), then everyone loads the map together and the 3-2-1 starts as soon as all players are in.
+- Lobby chat: press T to talk to the lobby while you wait.
+- After a match, everyone goes back to the lobby together for the next one, with the map you just played offered last.
+- Joining a match that is already going shows the match's players and score for a moment before you drop in.
+- Bot Match on this PC gets a short lobby too (about 12 seconds; press Enter to start right away).
+- Bots now have real callsigns and their own profile cards.
+
+### Improved
+- Much smaller downloads: the installer and the zip now carry just the game, and the first time it starts it downloads its game data (maps, models, textures and sounds) in a "Getting game data" window. After an update, only the parts that changed download again instead of the whole game, so updates are far quicker.
+- The game data itself is packed tighter, with nothing you can see changed.
+- Real motion-captured legs for strafing, backing up and crouch-walking. Other players now step sideways when they strafe, with their hips square to their gun, instead of turning their legs and running at an angle. When they back up, they really backpedal (toe first, short quick steps) instead of playing a forward walk in reverse. Crouched, they creep forward, back and sideways the same way. Diagonals blend smoothly between these, and the feet stay planted with no sliding. At full speed, the legs still turn and run the way they move.
+- Your operator now comes alive on the main menu and the LOADOUT page with real motion capture: a relaxed low ready stance, a look around the room, and a ready carry that plays whenever you pick a new gun. Heavy armor moves a little slower with a wider stance, light armor a little quicker. Both hands sit on the gun with the trigger finger along the guard. Prefer one pose? LOADOUT > OPERATOR > MENU STANCE lets you pick Auto, Low Ready, Scan or Ready Carry.
+- M.R.C. Hunters downed and revive moves are now motion captured. A downed player drops to the ground and crawls on hands and knees the way they move, and lies flat when a teammate drags them. The teammate dragging them backs away bent over, pulling them along. A reviver drops to one knee beside them, and a revived player pushes up off the ground and stands. Guns are put away while crawling and dragging.
+- Every HD first-person gun (Ultra textures) has a new hand-made finish: painted panels with chipped edges showing bare metal underneath, grippy rubber grips, satin polymer, brushed steel barrels and grime worked into the seams. The paint and metal now catch the light the way real materials do. Camos still work on every gun, and the wear and texture show through them. The HD guns also download a little smaller.
+
+### Fixed
+- Fixed a rare crash where the game closed with an "Entity despawned" error. A leftover engine hiccup like that is now written to the log and the game keeps going.
+- Fixed the game crashing when you went back to the menu after a match (M or Leave Game). Every gun's high-detail first-person model sat in video memory the whole time, even in the menu; now only the guns you carry are loaded, and they are let go when you leave the match. Ultra textures use about 3 GB less video memory.
+- Faces are real size again inside every helmet, men and women: the head now matches the helmet and the body instead of looking shrunk and sunk inside it. Each helmet is fitted around the head, so hair and skull stay hidden under the shell and nothing pokes through.
+- Eyes line up with eye slits and visors (Writ, Hauler and the rest) on men and women, and stay lit inside deep eye slits instead of vanishing in the helmet's shadow. Chinstraps sit on the chin, and heads face straight ahead.
+- Rigmate's visor no longer hides the eyes behind a dark band, and the Picker face sits behind its respirator instead of through it.
+- Glasshouse has a proper clear glass visor: the dark leftover panel on one side is gone.
+- Reflex and holographic sights on the HD first-person guns (Warrant, Lineman, Torque) showed a milky, blank window with no reticle. The glass is clear and the glowing reticle is back.
+
 ## 0.2.49 · 2026-12-07
 
 ### New
