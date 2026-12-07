@@ -18,6 +18,13 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.55 · 2026-12-07
+
+### Fixed
+- Ray tracing: Glasswater's snow, rock and ice no longer turn flat red, green and blue, and its sky is back instead of black.
+- Ray tracing: glowing lights, windows and screens now glow as brightly as with ray tracing off, and they really light the room around them. Seed Vault's storage hall is lit by its ceiling strip lights instead of sitting in the dark.
+- Ray tracing: skies, signs and other self-lit surfaces no longer come out nearly black.
+
 ## 0.2.54 · 2026-12-07
 
 ### Fixed
