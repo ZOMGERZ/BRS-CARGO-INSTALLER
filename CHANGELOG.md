@@ -18,6 +18,20 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.53 · 2026-12-07
+
+### Improved
+- Disc Launcher: the loaded disc now sits in the spin chamber half way down the barrel, with its teeth showing through both side windows, and you can watch the next disc feed in and spin up after every shot. When you fire, you see that same disc shoot down the rails and out of the muzzle before it flies on.
+
+### Fixed
+- Ray tracing no longer turns matches dark. The new skies on Seed Vault, Glasswater and Hulkyard were blocking the sun for the rays, so whole maps sat in black shade. Ray traced maps now also get real sky light, so shade outdoors is lit by the sky the way it is with ray tracing off, while spots the sky can't reach stay properly dark. See-through grates, leaves, rain and light beams no longer cast solid black shadows with ray tracing on.
+- Necks are back under every helmet: the helmet's rim was pulling the neck up into the head, so side views showed a gap or a sliver between the jaw and the collar. The neck now runs down into the collar, and the back of it curves in under the rim instead of bulging out.
+- The Lantern mask sits down on its hood instead of leaving a gap above it.
+- Disc Launcher: a stray spinning part by the grip is gone (it was the old chamber disc, sitting in the wrong place and wobbling off-centre).
+- Disc Launcher: no more big white flash right in front of the gun for one frame on every shot.
+- Muzzle flashes on guns with a sight (Warrant, Lineman, Torque) came out right in front of the sight instead of at the end of the barrel. They now leave the barrel tip again, from the hip and aimed, for you and for everyone you see firing.
+- Pre-match lobby: pressing READY on your own no longer throws you straight into a bot match. The lobby keeps counting down so other players can join, and READY only cuts the wait once at least two real players are in the lobby and all of them are ready.
+
 ## 0.2.52 · 2026-12-07
 
 ### Improved
