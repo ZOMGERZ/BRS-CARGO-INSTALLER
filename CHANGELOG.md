@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.54 · 2026-12-07
+
+### Fixed
+- You no longer start your second match outside the map. After your first match of a session, the view could stay where the last match left it: out in space looking at Threshold Ring from outside, or outside or under any other map, while you were really standing in the fight. The view now always follows you, and your own tracers and muzzle flashes no longer disappear from the second match on.
+
 ## 0.2.53 · 2026-12-07
 
 ### Improved
