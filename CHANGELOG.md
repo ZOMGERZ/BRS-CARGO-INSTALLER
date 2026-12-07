@@ -18,6 +18,39 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.48 · 2026-12-07
+
+### Improved
+- Guns sit lower and further right on screen at the hip, like a modern shooter: the sights ride well below your crosshair instead of level with it, so you see more of the fight. Aiming down sights is unchanged.
+
+## 0.2.47 · 2026-12-07
+
+### New
+- Guns now unlock as you level up, and LOADOUT shows the ones you haven't earned yet so you can see what you're working toward. Locked guns sit in the gun picker greyed out with a padlock and the level that opens them. Point at one to see its 3D model and numbers; you just can't equip it yet.
+- You start with the Warrant, Breacher, Sentinel and Staccato, plus the Disc Launcher, Cyclone, Nimbus, Rockfall and Mender for M.R.C. Retrieval. Then: Torque at level 2, Linecaster at 3, Lineman at 7, Sledge at 11, Charter at 15, Lancer at 19, Wasp at 24 and Core Cutter at 31. Each one has its own tile on the PROGRESS track. Prestige ranks keep every gun open.
+- The gun picker's showcase now lists each gun's damage, fire rate, magazine and range.
+
+### Improved
+- Freerunner bots on Crownline now ride the zipline down to the train and take the thermal vents up out of the Undercroft, and they brake at roof edges instead of running off them.
+- Curfew's Cable Yard has ziplines at last: climb a cable house, ride down onto the stalled cable car, then catch the other cable and ride it up into the enemy's yard.
+- Presets with a gun you haven't unlocked show a padlock and the level that opens them, and they're left out of the in-match loadout pick until then. Customizing one swaps the locked guns for open ones in your copy.
+- A loadout you saved earlier that holds a gun you haven't unlocked keeps it for later. Until then you spawn with an open gun in that slot, and LOADOUT tells you which.
+
+### Fixed
+- The default Clear visor finally looks like glass: every visor now reflects the world around it, with a bright sky band, a horizon line, window streaks that slide across as you turn, and a bright edge where the glass curves away. Clear glass has a light cool tint, and the face still shows through. Gold, Silver and Obsidian look like real mirrors now.
+- Glowwork medium and heavy armor, The Notary heavy armor (female) and Saint-Ivo Atelier heavy armor (male) now close every finger round their guns in third person: a few fingers and thumbs had been left stiff or bent with the palm.
+
+## 0.2.46 · 2026-12-07
+
+### Improved
+- Other players' arms look natural too: soldiers you see in third person now hold their guns with straight wrists and the same rifle stance as your own first-person view, including while reloading and sprinting.
+- Reloading the Breacher shell by shell no longer folds your trigger wrist back over the grip.
+- First-person guns are now HD: at Texture quality Ultra, the gun in your hands is a separate high-detail copy re-baked from its full 4K source model, with sharper paint, wear and machining up close. Other players' guns are unchanged.
+- First-person arms now match your armor: every armor set has its own arms and gloves for light, medium and heavy, in male and female builds, taken from the same model as your body (they used to borrow one of four older sets).
+
+### Fixed
+- Crownline no longer drowns the fight in hiss: its wind is a new, real howling-wind recording, the steam hiss on the vents is gone, and the wind, city and vent sounds now sit well under footsteps and gunfire.
+
 ## 0.2.45 · 2026-12-06
 
 ### New
