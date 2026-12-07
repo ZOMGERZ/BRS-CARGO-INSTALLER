@@ -275,8 +275,14 @@ jobs:
           NOTES="$RUNNER_TEMP/notes.md"
           python3 installer/.github/scripts/release_notes.py src/CHANGELOG.md "$V" installer/release-notes.md "$NOTES"
           cd dist
+          # Game data packs (source 0.2.50+): the big asset folders, which the
+          # game downloads from this release on its first start and after
+          # updates. Older source commits make none.
+          shopt -s nullglob
+          PACKS=(BRS-CARGO-Data-*.tar.zst)
+          echo "Data packs: ${#PACKS[@]}"
           gh release create "v$V" --repo "${{ github.repository }}" --title "BRS: CARGO $V" --notes-file "$NOTES" \
-            BRS-CARGO-Setup.exe BRS-CARGO-Windows.zip BRS-CARGO-Linux.AppImage BRS-CARGO-Linux.tar.gz SHA256SUMS.txt version.txt
+            BRS-CARGO-Setup.exe BRS-CARGO-Windows.zip BRS-CARGO-Linux.AppImage BRS-CARGO-Linux.tar.gz SHA256SUMS.txt version.txt "${PACKS[@]}"
         env:
           GH_TOKEN: ${{ github.token }}
 
