@@ -18,6 +18,17 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.52 · 2026-12-07
+
+### Improved
+- Quieter, cleaner gunfire mix. Other players' guns fall off much faster with distance, so a fight across the map is a faint rumble instead of a wall of noise, and close shots now come from their side instead of the middle of your head. Echoes are softer and spaced out, and only a few can ring at once, so a big firefight no longer piles up into a roar. Your own gun keeps its full punch.
+- New explosion sounds, made from real recordings of grenades, military charges, rockets and mortars. Every blast now has layers: the close crack and boom (panned toward where it went off), a deep far-off rumble that arrives late over distance like real sound does, an echo off the land outdoors or the walls indoors, and dirt and stones raining down after a close one. Grenades, rockets and Sledge mortar shells each sound different, and the Cleaver's disc burst and the Nimbus have real weight under them.
+- New firing sounds for the launchers: the Lancer's tube pop and rocket roar, the Rockfall's grenade launcher thump and the Sledge's mortar tube.
+- Reworked grenade throw from real motion capture, in first and third person. You wind up and throw overhand with your free hand while the gun stays in your other hand, and others see you twist into the throw. Players throwing while crouched or on the run use their own throws.
+- Texture quality Ultra now really is full resolution everywhere. Every armor set wears its full 2K textures in matches, not just in the menus, and map surfaces on Lance Station, Threshold Ring, Hulkyard, Glasswater, Seed Vault and the map maker are twice as sharp. Hulkyard's crates, tool carts, generators and other props use their full-detail textures too.
+- Every texture in the game now has smooth mipmaps and 16x anisotropic filtering, so floors, walls and armor stay crisp at a distance and at steep angles instead of shimmering or going blurry.
+- High keeps armor in matches at 1K and everything else at 2K, so cards with less video memory still run smoothly.
+
 ## 0.2.51 · 2026-12-07
 
 ### Improved
