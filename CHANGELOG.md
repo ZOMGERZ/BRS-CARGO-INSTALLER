@@ -18,6 +18,27 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.45 · 2026-12-06
+
+### New
+- Visor tints: pick your visor's glass color on LOADOUT > OPERATOR. Clear, Smoke, Amber and Ice Blue are yours from the start. Emerald, Crimson, Violet, Teal and Rose glass and the mirrored Gold, Silver and Obsidian unlock as you level up (they're on the PROGRESS track). Other players see your tint online.
+
+### Improved
+- Aiming a handgun looks like a real two-hand stance now: your arms reach out nearly straight and meet in a V, instead of elbows folded down and out with big hands bunched up under the sights.
+- Wrists in first person stay natural with every gun: elbows swing out where they need to so the hand stays in line with the forearm, and a hand never bends back over its wrist.
+- Sprinting with a handgun holds it canted at your chest, muzzle up a little, with both hands in line with your forearms (the old muzzle-down carry folded your wrists up over the gun).
+- The Lancer rocket launcher now loads from the left: its loading hatch is on the left side of the tube, so your support hand lays the new rocket in on its own side instead of reaching over the launcher. The reload brings the launcher forward into view, the hatch flips open, the rocket goes in beside it and your hand slams the hatch shut. Other players see the hatch open on their reloads too.
+- Bullets now leave glowing tracers and light trails. Every round draws a bright streak from the muzzle to exactly where it hits, tracer rounds glow and leave a trail of light that hangs in the air for a moment, and far shots stay a clean visible line instead of flickering out. You see them on your own shots, on bots and on other players online.
+- Each gun has its own tracer look: red for rifles and machine guns, amber for SMGs and pistols, white-hot for the Lineman and the Charter, orange for the Cyclone, short orange sparks for shotgun pellets, and electric cyan for the Wasp's smart rounds.
+- Muzzle flashes now come out of the exact end of every gun's barrel, in first person and on other players, and stay there through recoil, reloads and sprinting. Tracers start from the same spot.
+- Bigger, more realistic muzzle flashes: a white-hot point right at the muzzle, a fuller flame plume, side jets out of muzzle brakes on the Lineman, and a glow of hot gas that hangs for a moment after each shot.
+- The Effects setting controls how much you get: Low draws the streaks only, Medium adds glow and trails on tracer rounds, High puts trails on every round, Ultra adds glow to every round too.
+- Rifles, shotguns and every other two-handed gun: your trigger hand now holds the grip like a real rifle stance, elbow out to the side and the hand in line with the forearm, at the hip, while running and while aiming. Before, the forearm came up from under the grip and the wrist bent back past a right angle.
+
+### Fixed
+- The Lancer reload no longer pushes the rocket or your hand through the launcher.
+- Visors look like real glass again: glossy, with reflections and highlights, tinted in your color, and the face still shows through. They no longer look like there's nothing there.
+
 ## 0.2.44 · 2026-12-06
 
 ### New
