@@ -18,6 +18,31 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.49 · 2026-12-07
+
+### New
+- Player profiles: press I on the main menu (or click your nameplate) for your PROFILE. Pick a nameplate, banner, title and three showcase badges. You earn them by leveling up, prestiging and playing online. Everyone sees your nameplate on the scoreboard, and the player who takes you down shows theirs on a new KILLED BY card.
+- 49 badges to earn: career badges in bronze, silver and gold (kills, wins, headshots, long shots, cores, turrets, Lone Wolf wins, Hot Cell spikes), one for mastering each flagship map, one for each prestige rank, and season badges.
+- The season ladder: online matches with at least 4 real players earn Season Points. Climb the overall board and the board for each mode, and finish in the Top 500, 250, 100, 50, 20, 10 or 3 for a badge that stays on your profile. It starts with a two-week Preseason.
+- Your level, prestige and stats now live on your account, so they follow you to any PC.
+- Animated prestige visors: every prestige rank now unlocks its own animated helmet visor, matching that rank's animated gun skin (Slipstream, Contour Scan, Forgefire, Red Tiger Prime, Legion Circuit, Stormguard, Molten Titan, Core Flow, Sunburst and Eternal). They are solid glass that hides the face, with the animation running across the visor. Pick one on the OPERATOR tab of the LOADOUT page (locked ones can be tried on). In a match your visor powers up when you spawn, flares on a kill and flickers out when you die. Everyone online sees it, and bots never wear one.
+- New unlockable: the "What?! Over 9000" clip-on scouter. It clips to the left side of any helmet (open-face and mask sets too) with its lens right in front of your eye, and reads power levels: 1,000 when you spawn, climbing with every kill this life, near a core and when you carry one. Push it past 9000 and it overloads, cracks, throws sparks and pops, then reboots a few seconds later. You see the readout in the corner of your screen (it hides while you aim), everyone online sees yours, and it beeps and chirps (Settings > Audio > Scouter sounds). Four lens colours: green, red, blue and violet. It unlocks at Prestige 10 plus 30 online M.R.C. Retrieval wins (wins with bots filling seats count). Pick it on LOADOUT > OPERATOR; you can try it on before then.
+
+### Improved
+- Glasswater's bases are real buildings now, dressed by whoever holds them. Meridian's Vane Station: white enamel panels, navy stripes, chrome trim, a lit window band, floodlights on the roof and a clean ice-cutting crane over the cliff.
+- The Republic's Tallow Yard: red plate welded over bare steel beams, heater stacks glowing orange and smoking past the roof, tarps hung off the walls, and a garage inside with chain hoists and a crawler engine hanging from the roof trusses.
+- The Reclaimers' Kiln: salvaged plates lashed with cable, violet isotope paint glowing on the walls, enemy helmets on spikes beside every door, and a shrine of candles and helmet-topped totems around their core.
+- Inside every base: a real floor, roof trusses and lamps in the hall, poured concrete, beams, pipes and work lights in the generator gallery, plated steps down the stair, and a lattice sensor mast.
+- The Lung shows its real materials now: weathered concrete, dark steel, rusted lattice, crane-yellow paint and insulation foil, instead of plain white.
+- Glasswater's far snowfields and glacier no longer show a repeating pattern from a distance, and the glacier's seracs are now big melt-rounded blocks of ice instead of spiky shards.
+
+### Fixed
+- Threshold Ring: the stairs up to the footbridges and the garrison roof no longer have a giant black wall beside them. Their sides used to be one solid dark block as tall as the top landing; now they follow the steps down to the floor, with light wall panels, a dark stringer along the slope and a lit trim line.
+- The game no longer closes a few seconds after starting on a fresh install with an NVIDIA RTX card. MSAA and DLSS were both on by default and clashed at the main menu; now MSAA steps aside for FXAA whenever DLSS or ray tracing is on.
+- If a graphics error ever does close the game, it now starts the next time with ray tracing, DLSS and MSAA switched off, so it can't close again at every launch. You can turn them back on in Settings > Graphics.
+- The game no longer closes when you load into Hulkyard or Glasswater after playing Threshold Ring. Each map now starts with its own clean sky lighting, so the last map's reflections don't hang around on the next one either.
+- Prestige visors: the glow along the edge of the visor (Stormguard's arcs, Core Flow's channels, the Forgefire and Eternal rims) now follows the glass in a smooth line instead of breaking into flat patches, and the visor's shine is a little softer.
+
 ## 0.2.48 · 2026-12-07
 
 ### Improved
