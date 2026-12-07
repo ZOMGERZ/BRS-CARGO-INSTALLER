@@ -18,6 +18,14 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.56 · 2026-12-07
+
+### Fixed
+- Ray tracing: indoor areas now get the same soft fill light as with ray tracing off, so Seed Vault's storage hall, Cold Store and office are no longer near black. Shade outdoors is a little lighter too, closer to how it looks with ray tracing off.
+- Ray tracing: the glowing strip on your operator's chest in the menu and on LOADOUT is its real colour again instead of pure white.
+- Turning ray tracing off during a game no longer makes glowing lights blindingly bright.
+- Ray tracing: big rock walls, like Seed Vault's crater shaft, portal wall and yard cliffs, no longer randomly disappear and let you see through them.
+
 ## 0.2.55 · 2026-12-07
 
 ### Fixed
