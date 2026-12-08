@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.57 · 2026-12-08
+
+### Fixed
+- Your settings, key binds and loadouts now stick. They are saved the moment you change them, in your own user folder, so they no longer reset after a match, when the game starts, or after an update. Your current settings, level, camos and login are moved over by themselves the first time the game starts.
+
 ## 0.2.56 · 2026-12-07
 
 ### Fixed
