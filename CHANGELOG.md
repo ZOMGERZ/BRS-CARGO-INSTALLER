@@ -18,6 +18,20 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.60 · 2026-12-08
+
+### New
+- New Standard Team Deathmatch map: Drowned Plaza, the old capital's flooded Founders' Plaza on Maren, 8 against 8. The middle is a sunken square under knee-to-waist-deep water with the founder's statue still standing; around it run the Tideline canals with their humped footbridges, Ledger Row's two-storey blocks, the Hall of Records and the Exchange tower with their broken skybridges, the old elevated tram Viaduct on the west side, the Galleria arcade on the east and the Undercroft subway under it all. It is first in the Standard rotation.
+- Standing water: wading through the plaza basin and the canals slows you down the deeper it gets and stops slides, so the bridges, terraces and streets are the quick way round.
+- Drowned Plaza is fully dressed: wet granite setts and asphalt, limestone halls, brick terraces and glass towers in real photoscanned materials, the founder's bronze legs on his plinth with his head in the water, drowned buses and tram cars, the fallen skybridge, street lamps, benches and hydrants, and the flooded city running out to the horizon.
+- A storm over Maren: a low gold sun through broken cloud, rain, lightning with thunder rolling in after it, mist off the water, ripples and splashes round anyone wading, and the tide creeping 25 cm up the walls over the match. The PA sounds the curfew chimes, and at 6:00 left the Lance launches on the horizon.
+- WORLD · LIVE: the top-right box on the Multiplayer menu is now a live world map. Every area with players online right now glows in your menu colour (bigger and brighter with more people), players in a match send pulses of light along a line to our Oregon server, and your own spot is marked YOU. Hover a point for the country and head count.
+- Your privacy comes first: locations are worked out on our own server and rounded to squares about 300 km wide. Nobody ever sees your name, town or address on the map, and it's forgotten two minutes after you leave. Settings > Network > Show me on the world map takes you off it.
+
+### Improved
+- How to play (Find Match online, Offline, Host or Join a server, key O) and the server address box are now on the PLAY page, where you pick your mode. The name box only shows when you're signed out (signed in, your name is your account's).
+- Kill cam: the replay now keeps going after the killing shot until you see your character fall and hit the ground, played back exactly as your body really dropped. Right after the shot the camera swings over to your body, so you see it land even when your killer turns away. The hit and the first stagger play in slow motion. Space still skips it.
+
 ## 0.2.59 · 2026-12-08
 Shooting feels solid: point-blank shots land, and what you see is what the server counts.
 
