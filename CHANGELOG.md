@@ -18,6 +18,26 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.59 · 2026-12-08
+Shooting feels solid: point-blank shots land, and what you see is what the server counts.
+
+### Improved
+- Hit boxes now follow each player's real body: head, chest, arms and legs, crouching, sliding and leaning back to look up. Shots at a shoulder or a sliding player's legs count; shots at the air beside someone's hips no longer do.
+- Your bullets now leave from exactly where your camera is, even right after you crouch, slide or stand up (before, they could come from up to 70 cm higher or lower for a moment).
+- Online, the server now checks every shot against the exact moment you saw on screen when you fired it, even when packets arrive late or get resent.
+- Point-blank shots stay on target: up close, hip-fire spread never pulls a bullet more than about a hand's width off your crosshair. It fades back to normal between 5 and 10 m.
+- Blood and impact sparks on players now show when the server confirms the hit, so you never see blood on a shot that didn't count.
+- Real recorded gunshots for the Warrant, Lineman, pistol, Wasp, Charter, Breacher, Staccato, Torque and Cyclone, plus real bullet hits on bodies and metal, the crack of rifle rounds going past, and brass and shotgun shells clinking as they land.
+- Bigger hitmarkers on heavy hits, a short punch-in of the view on a kill, and each gun kicks with its own feel.
+- Getting shot: your view flinches away from the hit, damage arcs show how hard it was (blue while your armor holds), and at low health your heartbeat thumps and the screen edges pulse.
+- Bullets now hit snow, ice and water with their own splashes and sounds.
+- Team Deathmatch, Lone Wolf and the Firing Range: everyone moves a little slower (about 7%), so fights are easier to track and aim. Running is now 4.6 m/s and sprinting 6.9 m/s in medium armor (light armor is still a bit faster, heavy a bit slower); crouching and aiming down sights slow down by the same amount. Freerunner and M.R.C. modes keep their speeds.
+- Bots in Team Deathmatch, Lone Wolf and Freerunner are less of a sure shot (about a fifth fewer of their shots land). They take a moment longer to react when they spot you, their first shots after snapping onto you land a little off, they trail you when you strafe or run across their view, their aim gets shakier at range, and long full-auto bursts climb and spray. Stand still in the open up close and they're still dangerous. Bots in every mode also take a little longer to open fire on someone new.
+
+### New
+- Settings > Gameplay > Hit zones: in the Firing Range, see the shapes bullets actually hit on every other fighter (red head, orange body, yellow legs).
+- The game now writes shots.log next to it whenever your screen and the server disagree about a shot, so "my shots don't register" reports come with numbers.
+
 ## 0.2.58 · 2026-12-08
 Staff are here: the Owner and admins can keep matches clean, and you can report players.
 
