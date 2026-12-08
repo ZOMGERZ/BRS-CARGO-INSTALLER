@@ -18,6 +18,20 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.58 · 2026-12-08
+Staff are here: the Owner and admins can keep matches clean, and you can report players.
+
+### New
+- Report players: right-click someone on the scoreboard (Esc, then SCOREBOARD, or on the end screen) and pick REPORT. Choose Cheating, Abusive chat or voice, Offensive name or Other. The server sends staff what it saw in that match along with your report.
+- Staff tags: the game's Owner shows a gold OWNER plate before their name, and admins show their own tag (like NSA) in steel. You'll see it on name tags, the scoreboard, the lobby, chat, the kill feed and the KILLED BY card. Staff get no gameplay advantages.
+- Staff can remove, mute (chat and voice) and ban players who break the rules, and send a server message to every match. A muted player is told how long the mute lasts and why.
+- The server also keeps an eye on aim: very unusual headshot rates or accuracy get flagged for staff to look at. Nobody is ever banned automatically.
+- M.R.C. Retrieval: hard lock targeting. Press Z (or the middle mouse button) to lock onto the nearest enemy you can see. Amber corner brackets mark them with their distance in metres, and with the disc launcher, plasma rifle or gatling the lead ring follows them so you know exactly where to aim, even when they aren't under your crosshair. Press B (or mouse button 5) to step through every other enemy in view, nearest first. If your target dies or stays out of sight, the lock moves to the nearest enemy you can see. Press Z again to turn it off. It only shows you information and never moves your aim. Both keys can be changed in Settings > Controls.
+
+### Fixed
+- Kill cam: the replay now plays from your killer's own eyes in every mode, with their arms and gun in view, instead of from behind their head. Freerunner modes used to watch from over the shoulder; you can still pick that in Settings > Gameplay > Kill cam view, or flip to it with right click during a replay. Picking "Killer's eyes" now also keeps rocket, disc and grenade kills in the killer's eyes instead of riding the shot.
+- LOADOUT gun picker: every gun you haven't unlocked yet now shows in every slot's picker, greyed with a padlock, where it goes (Primary, Secondary or M.R.C. Retrieval) and the level it unlocks at. Before, a picker only listed its own slot's guns, so once all your primaries were open you never saw the Sledge, Charter, Lancer, Wasp or Core Cutter you were working towards.
+
 ## 0.2.57 · 2026-12-08
 
 ### Fixed
