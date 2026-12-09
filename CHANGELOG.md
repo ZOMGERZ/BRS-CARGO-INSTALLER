@@ -18,6 +18,21 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.61 · 2026-12-09
+M.R.C. Hunters wakes up: the Tenders are here.
+
+### New
+- M.R.C. Hunters: the Tenders, the robot fleet run by the mind that calls itself Patience, now roam Long Fall and fight both teams. Gnats, Skitters and Lamplighters hunt in packs and tag you for the others, Gleaners swoop on dropped cores and fly them to the Kiln, Kestrels dive on anyone who jets too long or too high, Linewalkers stomp the valley with cannons (hit the coolant pack on their backs), and Drays haul cores on four legs: break two and it falls and spills them.
+- The Crucible: at the 10 minute mark a giant six-legged walker climbs out of the Kiln and heads for the busiest lifter, jamming every lifter near it. Break the legs on one side to make it kneel, and it drops a Class III core worth 500 points.
+- Blackout EMP grenade (Hunters only, one per life, key 4 then G): knocks robots out for a few seconds and drains enemy jets.
+- The more cores a team launches, the angrier the Tenders get: they send more hunting groups, and most of them go after the team in the lead.
+- Long Fall is fully built: a fir forest, scanned rock and burnt ground, weather, Firstfall Edge and Breaker Yard towns with salvage cranes and ziplines, Tender dens in the corners, wrecks and cables across the Scar, and a base at each landing zone with a generator, turrets and loadout stations.
+- New robot sounds and Long Fall ambience.
+
+### Improved
+- Hunters movement: hold Shift to sprint, press crouch to slide, and keep holding crouch once you're fast to ski.
+- Hunters pacing: matches now run about 13 to 19 minutes with close scores (fewer starting cores, Core Falls every 3.5 minutes, lifters charge for 25 seconds).
+
 ## 0.2.60 · 2026-12-08
 
 ### New
