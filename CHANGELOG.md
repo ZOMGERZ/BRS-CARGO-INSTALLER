@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.62 · 2026-12-09
+
+### Fixed
+- Long Fall's sunlit meadows no longer wash out white in the distance.
+
 ## 0.2.61 · 2026-12-09
 M.R.C. Hunters wakes up: the Tenders are here.
 
