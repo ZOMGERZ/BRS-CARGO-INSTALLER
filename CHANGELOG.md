@@ -18,6 +18,13 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.63 · 2026-12-09
+Smoother match starts.
+
+### Fixed
+- Joining a match (above all M.R.C. Hunters) could freeze the game for 10 seconds or more, smear players across the screen and then drop you back to the menu. Armor, jetpack and robot pictures now take half the graphics memory they did, the robots and the Long Fall forest are only loaded for Hunters and let go when you leave, new models arrive over a few frames instead of all at once, and the server waits longer for a game that is still loading.
+- The picture no longer smears after a long hitch.
+
 ## 0.2.62 · 2026-12-09
 
 ### Fixed
