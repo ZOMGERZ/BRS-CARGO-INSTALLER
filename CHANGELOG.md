@@ -18,6 +18,12 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.65 · 2026-12-10
+
+### Fixed
+- M.R.C. Hunters robots use lighter textures where the extra detail can't be seen, so Long Fall needs about 350 MB less graphics memory.
+- Leaving an M.R.C. Hunters match now really lets go of the robots, so the menu and your next match have about 0.8 GB more graphics memory.
+
 ## 0.2.64 · 2026-12-10
 
 ### Fixed
