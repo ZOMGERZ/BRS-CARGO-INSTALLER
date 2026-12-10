@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.64 · 2026-12-10
+
+### Fixed
+- The game no longer closes a few seconds after a match starts loading (a crash added in 0.2.63, in every mode).
+
 ## 0.2.63 · 2026-12-09
 Smoother match starts.
 
