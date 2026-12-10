@@ -18,6 +18,30 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.66 · 2026-12-10
+Guns that hit where you point, sound like it, and run smoother.
+
+### Improved
+- Your crosshair now always shows exactly where your bullets go. Firing kick, screen shake, the dip when you land and the reload nod used to tilt the whole view for a moment, so the crosshair sat above your real aim; now the gun in your hands shows that motion instead.
+- Hits show the instant you fire online: the hitmarker, the hit sound and blood no longer wait a ping for the server. The server still decides damage and kills.
+- Your clicks and mouse turns reach the game one frame sooner.
+- Hip fire is much tighter while moving, and holding the trigger opens the spread about half as much as before and settles faster.
+- Gun sounds are louder and punchier again: the real recordings now have a deep thump and a mechanical clack layered under them. Hit, headshot and armor hit sounds are louder than the shots.
+- The gun in your hands follows your mouse tightly instead of trailing behind and wobbling.
+- Tracers fly over twice as fast and start right at the muzzle, so they reach the target together with the impact.
+- Camo patterns now load when a gun first wears one instead of all at start, which frees graphics memory on every screen.
+- Firing Range: the 10 m row now has a strafing dummy too, so every distance has a moving target.
+- Low latency set to On (the default) no longer costs a third of your frame rate. It used to let only one finished frame wait for the screen, so the processor and graphics card took turns; with VSync on, most frames then missed the screen's refresh and the game ran at about half the refresh rate. On now keeps the usual two frames, Off allows three for the steadiest frame rate, and Ultra keeps the old single frame for the least lag.
+- Changing Low latency now takes effect straight away instead of after a restart.
+- VSync no longer halves your frame rate. With VSync on, the game waited for the screen's refresh, and a frame that just missed one waited for the next: about 35 FPS on a 75 Hz screen while the game could draw 77. VSync now lets the game keep drawing and shows the newest finished frame at each refresh, still without tearing, on screens and drivers that support it.
+
+### Fixed
+- Online, hits you clearly saw land could count as misses: on a laggy moment the server didn't look far enough back in time, and your game tested a sliding enemy's body from the wrong moment. Both fixed; in our online test every hit you see now counts, up to 200 ms ping with frame hitches.
+- Fewer stutters during matches. Guns and first-person arms no longer load again each time someone respawns with them, ragdoll and glass physics no longer stall the game while it waits on other background work, and the physics stops running entirely while nothing is falling.
+- Shorter freezes when a match loads: big textures are now prepared in the background, and for a moment they can show as a flat colour while they load.
+- The game uses less system memory: textures no longer keep a second copy in RAM once they are on the graphics card.
+- Short stutters while camo patterns load in at the start of a match.
+
 ## 0.2.65 · 2026-12-10
 
 ### Fixed
