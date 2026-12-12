@@ -18,6 +18,12 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.69 · 2026-12-12
+
+### Fixed
+- A player's or bot's head, or another part of their armor, could stay one flat colour with no detail for the whole match.
+- The game no longer waits on the disk for a small note it saves every second, which could add to the long freeze some players get in their first match after an update.
+
 ## 0.2.68 · 2026-12-12
 Faster kills, jetpacks and skis that do what you tell them, and shorter match loads.
 
