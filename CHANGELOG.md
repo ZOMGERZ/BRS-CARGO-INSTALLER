@@ -18,6 +18,12 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.67 · 2026-12-12
+Fixes black guns and bare trees from 0.2.66.
+
+### Fixed
+- Guns, gloves and armor no longer show up black, and trees no longer lose their needles after a match loads. This came from the faster texture loading in 0.2.66, which is switched off until it is fixed properly, so a match can take a little longer to settle when it first loads.
+
 ## 0.2.66 · 2026-12-10
 Guns that hit where you point, sound like it, and run smoother.
 
