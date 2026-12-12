@@ -18,6 +18,19 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.68 · 2026-12-12
+Faster kills, jetpacks and skis that do what you tell them, and shorter match loads.
+
+### Improved
+- Time to kill is about a third shorter in every mode. Every gun, launcher and grenade now does half again as much damage to players: the Warrant drops light, medium and heavy armor in 4, 5 and 7 rounds instead of 6, 7 and 10; the Lineman and Linecaster take two body shots on any armor and a Lineman headshot drops anyone; the Charter takes two body shots on light and medium; a close Breacher blast drops any armor; and the Disc Launcher, Cyclone and Nimbus kill faster in M.R.C. Retrieval. Armor amounts and damage to turrets, generators, robots and glass are unchanged. The LOADOUT gun stats show the new numbers.
+- M.R.C. Retrieval base turrets are much less deadly. They take longer to lock on (you get more warning from the lock tone), fire more slowly, hit softer, turn slower, reach a little less far and are fooled for a moment when you cut left or right. A fast raider who skis in and weaves can now grab the M.R.C. and get out alive; standing or walking around in the open under a turret still gets you killed.
+- M.R.C. Retrieval and M.R.C. Hunters: the jetpack climb now levels off instead of speeding up the whole time you hold it, and you stop rising soon after you let go, so it is much easier to hold a height or land where you mean to. Jetting while falling catches you faster, and a full tank lasts longer once you are at full climb.
+- Steering in the air now turns your flight path toward the keys you hold (harder while jetting) instead of giving a small sideways push. It never adds speed. Holding back against your path is an air brake.
+- On skis, A and D now carve your path that way while you keep aiming where you look, so you can strafe at speed. S plows you to a stop much faster. With no keys held you glide just like before.
+- Skis now hiss on the snow and ice, louder when you carve, throw a spray off the edges in hard turns, and the view leans very slightly into a carve (only with Head bob on). The jet sound settles to a steadier burn once the climb levels off.
+- Much shorter freeze when an M.R.C. Hunters match loads: the Long Fall ground and the distant forest are now built in the background and appear a moment after the rest of the map, instead of holding up the game.
+- Faster texture loading is back, fixed this time: matches settle sooner after they load, and guns, gloves, armor and trees keep their real colours.
+
 ## 0.2.67 · 2026-12-12
 Fixes black guns and bare trees from 0.2.66.
 
