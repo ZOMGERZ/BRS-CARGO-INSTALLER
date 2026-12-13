@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.71 · 2026-12-13
+
+### Fixed
+- TDM Standard (Drowned Plaza): the lower walls of the glass towers no longer look like flat black slabs, and the pale walls round the spawns are no longer washed out in the rain haze.
+
 ## 0.2.70 · 2026-12-12
 
 ### Fixed
