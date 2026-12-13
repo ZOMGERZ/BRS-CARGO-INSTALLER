@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.70 · 2026-12-12
+
+### Fixed
+- TDM Standard (Drowned Plaza): the station walls, the steel blocks round the basin and mezzanine, the steel slabs on stands and other dark steel no longer look like flat black untextured boxes, and walls in the shade are no longer pitch black.
+
 ## 0.2.69 · 2026-12-12
 
 ### Fixed
