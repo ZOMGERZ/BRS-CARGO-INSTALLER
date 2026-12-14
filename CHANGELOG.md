@@ -18,6 +18,14 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.74 · 2026-12-14
+
+### Improved
+- Updates are smaller again: the banner, nameplate and badge art now comes as its own game data download, so it only downloads again when it changes.
+
+### Fixed
+- LOADOUT: the armor set you wear is pictured first, and a picture only appears once it's finished (no more empty or dark cards filling in, or black silhouettes, just after launch).
+
 ## 0.2.73 · 2026-12-14
 A new look for the LOADOUT page, plus new and remade banners, nameplates and badges.
 
