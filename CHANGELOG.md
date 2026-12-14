@@ -18,6 +18,26 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.73 · 2026-12-14
+A new look for the LOADOUT page, plus new and remade banners, nameplates and badges.
+
+### New
+- 16 new banners: a Standard for each flagship map (win 50 there), Meridian, Severed and Reclaimer Colours (win 50 on that side), Tender's Eye and Long Fall for M.R.C. Hunters, Hot Cell Runner for Freerunner, and season banners for the Top 500, Top 100, Top 10 and Preseason Founders.
+- 20 new nameplates: a plate for each flagship map's mastery, M.R.C. Hunters plates (Long Fall, Tender Swarm, Lifter), side plates, Jet Trail (100 M.R.C. Retrieval wins), Overload (earn the What?! Over 9000 scouter) and new prestige plates for Ranger, Veteran, Centurion, Praetorian, M.R.C. Expert and Radiant.
+- 26 Mk II nameplates: remade versions of Hazard Line, Meridian Glass, Severed Cloth, Threshold Ring, Hulkyard Rust, Crownline Blue Hour, Seed Vault, Grid Circuit, Signal Static, Storm Cell, Thermite, Night Market, Vigil Aurora, Red Tiger, Solar Flare, Ninety-Nine, Bronze, Silver, Gold, Victor, Marksman, Turret Breaker, Hot Cell, Season Podium, Season Veteran and Preseason Founder. The originals stay exactly as they were, and each Mk II unlocks together with its original.
+- 9 new badges to go with them: side colours, Hunter, Tender Breaker, Lifter, Jet Wing, Freerunner and Over 9000.
+
+### Improved
+- LOADOUT now shows pictures of everything: every gun as its real model in your camo, and every armor set as a picture of the operator wearing it.
+- Each gun shows bars for damage, fire rate, range and control (M.R.C. guns: damage, fire rate and blast or range, plus what the gun is for), made from the guns' real numbers.
+- Picking a gun compares it with the one you have now: blue means better than yours, orange means worse, and a grey tick shows where yours sits.
+- Weight classes show as three figures of your own armor with armor and speed meters (and how many guns you carry in M.R.C. Retrieval).
+- Standard and M.R.C. Retrieval are now two big mode cards that say what each is for, and your loadouts are cards with their guns on them. The loadout cards in a match look the same.
+- OPERATOR shows one section at a time (armor set, face, visor tint, prestige visor, stance). Armor sets are sorted by when they unlock and show which weights are open, and the camera moves in on the helmet for the face and visor.
+- Every banner has been remade at twice the detail as real embroidered cloth (satin stitch, padded gold and silver work, light thread) hanging from turned metal finials. Standard Issue, Carbon Weave, Lance Station, Haven Moon, Glasswater Ice, Drowned Plaza, Core Glow, Black Ice, Master Legend, Operator, Long Shot, Core Runner and Lone Wolf nameplates are remade as machined metal frames around real 3D scenes.
+- Banners and nameplates are alive in the menus: gold and silver catch a moving sheen, light thread and lamps pulse, fire and static flicker. Menu motion set to Still holds them steady.
+- Nameplates and banners pick a sharper or lighter picture to match how big they are on screen, so small scoreboard rows and big 4K profile cards both look crisp.
+
 ## 0.2.72 · 2026-12-14
 
 ### Improved
