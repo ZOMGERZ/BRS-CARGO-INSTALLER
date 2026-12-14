@@ -18,6 +18,12 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.72 · 2026-12-14
+
+### Improved
+- PROFILE no longer opens a window. The menu fades away, the camera glides so your operator stands on the left, your banner hangs behind them, and your profile shows in the middle of the screen. EXIT (or Esc) glides everything back to the menu.
+- The camera on the LOADOUT page now glides smoothly when you switch tabs instead of jumping.
+
 ## 0.2.71 · 2026-12-13
 
 ### Fixed
