@@ -245,13 +245,6 @@ code{font:14px var(--mono);background:var(--deep);border:1px solid var(--line);p
 .timeline span{font-size:15px;line-height:1.45;color:var(--mute)}
 .story-card{padding:24px;display:flex;flex-direction:column;gap:10px}
 
-/* Patreon button: its own slot at the far right of the header, Patreon coral */
-.patreon{display:inline-flex;align-items:center;gap:9px;min-height:42px;padding:10px 16px;margin-left:-8px;background:#ff424d;color:#fff;border:1px solid #ff424d;font:700 18px/1 var(--head);letter-spacing:1.5px;text-transform:uppercase;transition:background .15s,box-shadow .15s}
-.patreon:hover{background:#ff5a63;color:#fff;box-shadow:0 0 26px rgba(255,66,77,.45)}
-.patreon svg{width:18px;height:18px;flex:none}
-.site-head .head-side{padding-right:24px;border-right:1px solid var(--line2)}
-@media (max-width:760px){.site-head .head-side{padding-right:0;border-right:0}.patreon{margin-left:0}}
-
 /* FAQ page */
 .beta-note{display:flex;gap:24px;align-items:flex-start;margin:8px 0 18px;padding:26px 28px;border:1px solid var(--red);background:linear-gradient(90deg,rgba(238,58,47,.14),rgba(20,23,28,0) 70%),var(--lit)}
 .beta-note .h3{margin:0 0 8px}
@@ -265,4 +258,4 @@ code{font:14px var(--mono);background:var(--deep);border:1px solid var(--line);p
 .faq-cards .n,.made .n{font:500 12px/1 var(--mono);letter-spacing:2px;color:var(--red);text-transform:uppercase}
 .faq-cards .h3,.made .h3{margin:0}
 #how-its-made .lede,#how-its-made .made{margin-top:0}
-@media (max-width:560px){.patreon span{display:none}.patreon{padding:10px 12px}.site-head .wrap{column-gap:14px}.brand{margin-right:auto}}
+@media (max-width:560px){.site-head .wrap{column-gap:14px}.brand{margin-right:auto}}
