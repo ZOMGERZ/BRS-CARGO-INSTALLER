@@ -259,3 +259,5 @@ code{font:14px var(--mono);background:var(--deep);border:1px solid var(--line);p
 .faq-cards .h3,.made .h3{margin:0}
 #how-its-made .lede,#how-its-made .made{margin-top:0}
 @media (max-width:560px){.site-head .wrap{column-gap:14px}.brand{margin-right:auto}}
+.support{margin-top:6px;padding:12px 22px;border:1px solid var(--line2);background:rgba(20,23,28,.6);font:700 17px/1 var(--head);letter-spacing:1.5px;text-transform:uppercase;color:var(--soft)}
+.support:hover{border-color:var(--red-soft);color:var(--red-soft)}
