@@ -18,6 +18,30 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.76 · 2026-12-15
+Open House, a new Team Deathmatch map; SHANNON gets its own body; FRIENDS gets a whole new look.
+
+### New
+- Open House, a new 8v8 Team Deathmatch map on Hearthside Close, the one finished street of Firstfall. Fight through two show homes and two half-built houses round Pod One, the drop pod in the middle of the street, or flank through the storm channels and the culverts under the road.
+- Every few minutes the street puts on its open house: the garage doors roll up, the porch lights come on and the sprinklers start, opening new ways through the houses for 40 seconds.
+- The match starts at golden hour and a storm rolls in as it goes on: clouds, rain on the streets, lightning and thunder by the end.
+- If the enemy pushes deep into your half, the spawns swap sides so nobody gets trapped in their own yard.
+- SHANNON has its own body: a slender faceted graphite frame with glowing signal-gold lines and a smoked-glass crown. The lattice of light inside the crown turns slowly while it thinks, spins fast in a fight, and stops when it goes down.
+- RECENT tab in FRIENDS: the last 20 players from your online matches, with their nameplates, so you can add someone you just played with.
+- ADD FRIEND shows the player's nameplate before you send, so you never add the wrong person.
+- Friend profiles: press V (or PROFILE) on any friend or recent player to see their nameplate, showcase badges, season place and career numbers. In the menu their banner hangs behind your operator.
+
+### Improved
+- FRIENDS has a whole new look. No more black box: like PROFILE, the menu fades, your operator steps to the left and your friends fill the right side. Every friend shows as their own nameplate, with where they are in plain words (mode, map and how long they've been in), sorted by in a match, online, then offline.
+- Your party is always in view at the top of FRIENDS: four seats with the leader tag, people still deciding, + INVITE seats, and SHANNON's gold seat (click it to bring SHANNON along or send it home; GRADE picks how sharp it plays).
+- Pick a friend and you get one main button (JOIN, INVITE TO MATCH or PARTY INVITE), PROFILE, and ··· for remove and block. Keys: arrows pick, Enter, P party invite, V profile, Tab next tab, F add a friend, R closes.
+- Friends now see "In a lobby" while you're in a pre-match lobby, and can join you there.
+- The invite pop-up moved to the bottom right with the sender's nameplate, the map, a JOIN button and a bar that shows how long it stays up.
+
+### Fixed
+- Name tags no longer show through the scoreboard or the loadout screen.
+- SHANNON's radio line moves up while the KILLED BY card is on screen, so the two don't overlap.
+
 ## 0.2.75 · 2026-12-15
 SHANNON: a star AI squadmate who can join your team.
 
