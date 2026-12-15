@@ -18,6 +18,19 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.75 · 2026-12-15
+SHANNON: a star AI squadmate who can join your team.
+
+### New
+- SHANNON, the star AI player, can join your team. Invite it from the PARTY tab (or Settings > Gameplay > SHANNON squadmate) and pick how sharp it plays: Student, Tutor or Headmaster. It takes a bot's seat on your team in every mode (in Lone Wolf it's a rival with a bounty on its head: +2 points and +150 score for taking it down), plays by the same rules as everyone, and never picks up a core.
+- Press H to give SHANNON orders: follow, hold, push, defend, or let it make its own call. It talks to you over the radio in the bottom left, and wears a gold AI chip on its name tag.
+
+### Improved
+- CHOOSE A MODE: the M.R.C. MATCHUP picker (and its F key) is gone. You already pick your side when you join an M.R.C. Retrieval match, so it wasn't needed.
+
+### Fixed
+- Parties: when the party leader finds a match, the rest of the party now follows them into the pre-match lobby straight away (they used to show up only after the match had started). Members who were searching or sitting in another lobby follow too.
+
 ## 0.2.74 · 2026-12-14
 
 ### Improved
