@@ -18,6 +18,23 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.77 · 2026-12-16
+Trenchline, a new 20v20 mode on Seventh Fall, and a new Team Deathmatch map: Greenhook.
+
+### New
+- Trenchline, a new 20v20 mode: push the front line sector by sector across Seventh Fall, a Haven farm valley cut by a maze of trenches. Take the enemy's command posts all the way to their HQ; if time runs out, the side holding more ground wins.
+- Seventh Fall: trenches lined with timber, corrugated iron and sandbags, dugouts and tunnels, the drained Basin and its pump house, a crashed hauler, wire and craters across no-man's land, under rain and distant shelling.
+- TRENCHLINE tab on the season ladder.
+- Greenhook (Team Deathmatch Standard, 8v8): a jungle farm station on Haven where the Sallow river hooks below the ridge. Fight hut to hut across stilt decks and plank walkways, wade the creek, take the Longhouse standing in the water, run the Deadfall Log over Spill Falls or slip through the cave behind them, and crawl through the Heron Six, a crashed cargo lifter lying bank to bank. Late-afternoon sun after rain, a squall rolls through mid-match, and gunfire sends birds bursting out of the canopy.
+
+### Improved
+- Open House looks much more real: the containers, concrete barriers, sandbag walls, fences, railings, hedges, sofas, beds, kitchens, wall frames and building supplies are now detailed scanned models, and the yards and the stockyard behind them are full of site gear. Cover is exactly where it was.
+
+### Fixed
+- Some garden plants on Open House were invisible.
+- A rare crash while loading maps with lots of detailed models.
+- The game could close if the scoreboard was open during the loadout countdown at the start of a match.
+
 ## 0.2.76 · 2026-12-15
 Open House, a new Team Deathmatch map; SHANNON gets its own body; FRIENDS gets a whole new look.
 
