@@ -18,6 +18,11 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.78 · 2026-12-17
+### Fixed
+- Every bot match on your PC now goes through the same pre-match lobby and map vote as online play, and the lobby says why you're offline: when the online server can't be reached or is on a different version, when the account server is down, when you pick PLAY BOTS INSTEAD without logging in, and when your party leader plays bots. Before, these dropped you straight into a match.
+- Graphics cards with 8 GB of video memory or less now start on High textures instead of Ultra (once; you can raise it again in Settings), so big 40-player matches don't run out of memory.
+
 ## 0.2.77 · 2026-12-16
 Trenchline, a new 20v20 mode on Seventh Fall, and a new Team Deathmatch map: Greenhook.
 
