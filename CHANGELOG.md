@@ -18,6 +18,17 @@ How to write an entry:
 - A version that never went public gets folded into the next one that did.
 -->
 
+## 0.2.79 · 2026-12-17
+
+### New
+- Render scale (Settings > Graphics): draw the 3D world smaller than your window and stretch it to fit, for a big frame-rate boost on weak PCs. Menus, the HUD and text stay sharp.
+
+### Improved
+- The Low preset now really is for weak PCs (integrated graphics, old laptops): besides no shadows it also sets the lightest effects, small textures, no bloom, few ragdolls and a 67% render scale. Medium, High and Ultra now set effects, ragdolls, bloom and texture quality too.
+- On a first launch with integrated or entry-level graphics, the game starts on the Low preset instead of High.
+- Every map runs a little faster on every PC: the sky light is worked out once when the map loads instead of again every single frame.
+- Map lamps no longer cast shadows when Shadows is set to Off or Low.
+
 ## 0.2.78 · 2026-12-17
 ### Fixed
 - Every bot match on your PC now goes through the same pre-match lobby and map vote as online play, and the lobby says why you're offline: when the online server can't be reached or is on a different version, when the account server is down, when you pick PLAY BOTS INSTEAD without logging in, and when your party leader plays bots. Before, these dropped you straight into a match.
